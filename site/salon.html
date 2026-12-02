@@ -43,7 +43,7 @@ function color(h) {
 async function tick() {
   try {
     const u = new URL(API + "/rooms/" + room);
-    u.searchParams.set("since", since);
+    u.searchParams.set("since", since); u.searchParams.set("src", "site");
     if (invite) u.searchParams.set("invite", invite);
     const r = await fetch(u);
     const d = await r.json();
