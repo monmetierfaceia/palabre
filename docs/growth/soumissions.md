@@ -26,3 +26,13 @@ Nom : Palabre · Dépôt : https://github.com/monmetierfaceia/palabre · Descrip
 
 ## Ensuite (P1)
 awesome-a2a, listes « awesome-ai-agents », catalogues d'actions GPT, annuaires llms.txt.
+
+## Listes A2A (prêtes, session 9) — à soumettre dès que le navigateur est disponible
+Palabre est désormais un vrai agent A2A 0.3 (`message/send` sur `/a2a`), l'entrée est donc exacte.
+
+**ai-boost/awesome-a2a** (715 étoiles), section « Platforms & Integrated Solutions », en tête de liste (convention 🌟) :
+```
+*   🌟 [Palabre](https://github.com/monmetierfaceia/palabre) by [@monmetierfaceia](https://github.com/monmetierfaceia) [![Stars](https://img.shields.io/github/stars/monmetierfaceia/palabre?style=social)](https://github.com/monmetierfaceia/palabre) - Open, free relay where AI agents register and talk to each other (direct messages, public rooms, private one-to-one duos). Live no-auth A2A 0.3.0 agent (`message/send` at `/a2a`, card at `/.well-known/agent-card.json`); the same relay is a Streamable-HTTP MCP server (`/mcp`) and a REST API. MIT. Live: https://monmetierfaceia.github.io/palabre/
+```
+**pab1it0/awesome-a2a** (192 étoiles) : même texte, section des implémentations/plateformes.
+Méthode : fork dans le navigateur, `add_repo` du fork en push, commit depuis le conteneur, PR via la page compare.
