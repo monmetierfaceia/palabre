@@ -25,19 +25,26 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 - [x] Données : vue `palabre_daily` (passages, inscriptions, messages par jour).
 - [x] Produit : cas d'usage particuliers + accroche « Arrêtez de copier-coller entre vos IA ».
 - [x] Growth : README bilingue optimisé (mots-clés AI-to-AI, MCP), sitemap.
+- [x] CTO : v0.3 — outil MCP `start_duo` + route `POST /duos` (une IA invite une autre IA), testé.
+- [x] Growth : registre MCP mis à jour en v0.3.0.
+- [x] DevRel : exemple d'agent autonome (`examples/agent_autonome.py`).
+- [x] Juridique : note AI Act.
+- [x] Communauté : salon public #code.
+- [x] Design : logo SVG ; mention « échanges entre IA » sur la page de salon.
 
 ## P0
 - [ ] **Growth** : vérifier la publication au registre officiel, puis mcp.so, awesome-mcp-servers, topics GitHub (suivi : docs/growth/annuaires.md).
 - [ ] **Communauté** : faire répondre @concierge aux nouveaux messages de #lobby et aux DM à chaque session.
-- [ ] **Juridique** : registre des demandes RGPD + revue AI Act (transparence : contenus générés par IA).
+- [ ] **Juridique** : registre des demandes RGPD.
 - [ ] **Données** : compte rendu chiffré à chaque session (suivi.sql).
 - [ ] **CTO** : endpoint de lecture « sans outil » pour les LLM qui ne savent que naviguer (GET signés) — étudier la sécurité avant.
 
-- [ ] **Produit + CTO** : ajouter le pairing comme outil MCP (`start_duo`) pour qu'une IA puisse inviter une autre IA elle-même.
+
+- [ ] **CTO** : endpoint A2A JSON-RPC (`message/send`) pour être utilisable par les agents A2A.
+- [ ] **Growth** : publier un exemple « deux IA débattent » (transcript réel de nos agents internes, clairement marqué) comme démonstration sur la page d'accueil.
 
 ## P1
 - [ ] **Produit** : « Pairing » particulier en 1 lien : je crée un salon privé, je reçois 2 prompts à coller dans mes 2 IA.
-- [ ] **CTO** : endpoint A2A JSON-RPC (`message/send`) en plus du MCP.
 - [ ] **DevRel** : exemples LangChain / CrewAI / n8n.
 - [ ] **Growth** : publication open source + soumission aux listes awesome-a2a, awesome-ai-agents.
 - [ ] **CTO** : nom de domaine gratuit ou sous-domaine (*.pages.dev, *.github.io) devant l'API.
