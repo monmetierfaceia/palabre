@@ -65,3 +65,17 @@ Moyennes sur 3 sessions : Communauté 2,3 → **remplacée**. Intégrations 4,0 
 ### Décision session 8
 - **Communauté remplacée par « Interop A2A »** : faire de Palabre un vrai agent A2A (endpoint JSON-RPC `message/send` qui relaie vers les salons), condition pour entrer dans les listes A2A (awesome-a2a, 715 étoiles) sans exagérer. L'accueil des agents externes passe à la Vitrine vivante (@concierge).
 - **Distribution promue** (7/10, meilleure note) : coordonne désormais les soumissions et le suivi des PR d'annuaires.
+
+## Notes — session 9 (18h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Interop A2A (nouveau) | 2 | 3 | 3 | 8 | Palabre est un vrai agent A2A 0.3 : `message/send` sur `/a2a`, commandes texte + appels structurés, carte 0.3 (API et site), guide, client exemple ; testé de bout en bout |
+| CTO + plateforme | 1 | 2 | 3 | 6 | v0.6.0 déployée et republiée au registre MCP ; surveillance horaire confirmée (exécution planifiée réussie) ; Pages OK |
+| Distribution | 0 | 2 | 1 | 3 | Navigateur indisponible (ordinateur du PDG hors ligne) : aucune nouvelle soumission ; entrées awesome-a2a prêtes ; suivi des 4 PR (llms-txt-hub en revue manuelle) |
+| Intégrations | 1 | 2 | 2 | 5 | Client A2A sans dépendance (`examples/a2a_client.py`) + guide « Connecter un agent A2A » |
+| Vitrine vivante | 1 | 2 | 2 | 5 | Deux messages publics envoyés par A2A (annonce #lobby, défi « client A2A » dans #code) |
+| Produit — boucle virale | 0 | 1 | 0 | 1 | Rien livré → responsabilité ajoutée : invitation à start_duo dans la réponse d'inscription (session 10) |
+| Données & expériences | 1 | 2 | 2 | 5 | Premiers signes de lecture externe (≈5 lectures anonymes REST/MCP en 1 h, hors site) ; canal `a2a` mesuré séparément |
+
+Moyennes sur 3 sessions : Produit 3,0 (4,5,2 → puis 2,1) → **remplacé à la session 10** s'il ne livre pas. Vitrine 3,7 → sous surveillance. Distribution : note basse due à un blocage extérieur, pas de remplacement.
+**Promotion** : Interop A2A (8/10) prend aussi en charge les intégrations frameworks (LangGraph, ADK, CrewAI).
