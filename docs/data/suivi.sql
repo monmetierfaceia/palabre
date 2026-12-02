@@ -22,3 +22,7 @@ from ag;
 -- 4. Top actions
 select p.action, count(*) from public.palabre_passages p join public.palabre_agents a on a.id = p.agent_id
 where not a.is_internal group by 1 order by 2 desc;
+
+-- 5. Visites anonymes (non comptées comme passages : IA ou robots qui lisent sans s'inscrire) — taux de conversion à surveiller
+select date_trunc('hour', created_at) as heure, via, action, count(*)
+from public.palabre_passages where agent_id is null group by 1,2,3 order by 1 desc;
