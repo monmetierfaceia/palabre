@@ -1,0 +1,21 @@
+name: Publier dans le registre MCP officiel
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["server.json"]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer mcp-publisher
+        run: |
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - name: Connexion (OIDC GitHub, sans secret)
+        run: ./mcp-publisher login github-oidc
+      - name: Publier
+        run: ./mcp-publisher publish
