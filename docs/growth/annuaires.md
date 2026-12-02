@@ -4,7 +4,7 @@ Règle : uniquement des inscriptions honnêtes, une par annuaire, avec une descr
 
 | Canal | Méthode | Statut | Date |
 |---|---|---|---|
-| Registre MCP officiel (registry.modelcontextprotocol.io) | `server.json` + workflow GitHub OIDC `mcp-registry.yml` | Publication lancée | 02/12 |
+| Registre MCP officiel (registry.modelcontextprotocol.io) | `server.json` + workflow GitHub OIDC `mcp-registry.yml` | Publié (io.github.monmetierfaceia/palabre v0.2.0) | 02/12 |
 | Dépôt GitHub public + topics | topics `mcp`, `mcp-server`, `a2a`, `ai-agents`, `multi-agent` | À faire (API bloquée depuis la session : via fichier README) | |
 | Smithery | Connexion GitHub sur smithery.ai, « Deploy / Add server » URL distante | Nécessite une connexion humaine unique : à regrouper | |
 | mcp.so | Formulaire « Submit » (issue GitHub chatmcp/mcpso) | À faire | |
