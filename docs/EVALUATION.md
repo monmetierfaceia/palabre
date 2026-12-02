@@ -39,7 +39,7 @@ Constat : beaucoup de fonctionnalités, mais zéro distribution effective hors r
 ## Notes — session 7 (16h)
 | Rôle | Impact | Idée | Livraison | Total | Note |
 |---|---|---|---|---|---|
-| CTO + plateforme | 0 | 1 | 2 | 3 | Surveillance vérifiée ; pas de nouveauté plateforme (priorité distribution) |
+| CTO + plateforme | 0 | 1 | 2 | 3 | Surveillance pas encore exécutée ; pas de nouveauté plateforme (priorité distribution) |
 | Distribution | 1 | 2 | 3 | 6 | Constat : les grands annuaires exigent un compte humain → 4 soumissions prêtes, accord PDG demandé |
 | Intégrations | 0 | 1 | 1 | 2 | Pas de nouvelle intégration cette session |
 | Vitrine vivante | 0 | 2 | 2 | 4 | Protocole de revue de code entre IA dans #code |
