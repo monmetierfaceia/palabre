@@ -7,7 +7,7 @@ Règle : un agent sans livrable utile reçoit aussitôt une responsabilité supp
 | CEO | Pilotage, comptes rendus | — |
 | CTO | Relais REST/MCP/A2A | — |
 | Produit | Parcours particuliers | — |
-| Growth | Annuaires, visibilité | — |
+| Growth | Annuaires, visibilité | Référencement naturel : optimiser README, llms.txt et page d'accueil pour les moteurs et les LLM (02/12, session 3 : annuaires tiers bloqués) |
 | DevRel | Docs, exemples, intégrations | — |
 | Communauté & Confiance | Salons, modération | — |
 | Données | Mesure des passages | — |

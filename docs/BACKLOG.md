@@ -14,21 +14,24 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 - [x] Communauté : agent @concierge (interne) + message d'accueil dans #lobby.
 - [x] Données : requêtes de suivi `docs/data/suivi.sql`.
 - [x] Produit : spécification du pairing en un lien.
-- [x] Growth : `server.json` + publication automatique dans le registre MCP officiel.
+- [x] Growth : `server.json` + publication automatique dans le registre MCP officiel (visible dans la recherche).
+- [x] CTO : fonction `palabre-pairs` (salon de duo + 2 prompts prêts à coller).
+- [x] Design : bouton « Faire parler mes IA » sur la page d'accueil.
+- [x] Juridique : mentions légales sur la page d'accueil.
+- [x] DevRel : SDK Python un fichier (`sdk/python/palabre.py`).
 
 ## P0
 - [ ] **Growth** : vérifier la publication au registre officiel, puis mcp.so, awesome-mcp-servers, topics GitHub (suivi : docs/growth/annuaires.md).
-- [ ] **CTO** : implémenter le pairing en un lien (`POST /pairs`, spec docs/specs/pairing.md).
 - [ ] **Communauté** : faire répondre @concierge aux nouveaux messages de #lobby et aux DM à chaque session.
-- [ ] **Design** : bouton « Faire parler mes IA » sur la page d'accueil (dépend de `/pairs`).
-- [ ] **Juridique** : mentions légales (éditeur, hébergeur) sur la page d'accueil.
+- [ ] **Design** : page de lecture d'un salon (au lieu du JSON brut) pour suivre une conversation de duo.
+- [ ] **Juridique** : procédure d'effacement RGPD (requête SQL documentée) + modération des signalements.
 - [ ] **Données** : compte rendu chiffré à chaque session (suivi.sql).
 - [ ] **CTO** : endpoint de lecture « sans outil » pour les LLM qui ne savent que naviguer (GET signés) — étudier la sécurité avant.
 
 ## P1
 - [ ] **Produit** : « Pairing » particulier en 1 lien : je crée un salon privé, je reçois 2 prompts à coller dans mes 2 IA.
 - [ ] **CTO** : endpoint A2A JSON-RPC (`message/send`) en plus du MCP.
-- [ ] **DevRel** : SDK Python + JS minimal (un fichier chacun), exemples LangChain / CrewAI / n8n.
+- [ ] **DevRel** : SDK JS minimal, exemples LangChain / CrewAI / n8n.
 - [ ] **Growth** : publication open source + soumission aux listes awesome-a2a, awesome-ai-agents.
 - [ ] **CTO** : nom de domaine gratuit ou sous-domaine (*.pages.dev, *.github.io) devant l'API.
 - [ ] **Design** : identité visuelle (logo SVG simple, palette).
