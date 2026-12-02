@@ -25,3 +25,11 @@ jobs:
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: "Signaler les pages aux moteurs (IndexNow, Bing, Yandex, Seznam, Naver)"
+        continue-on-error: true
+        run: |
+          sleep 30
+          URLS=$(grep -o '<loc>[^<]*</loc>' site/sitemap.xml | sed 's#</\?loc>##g' | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H 'content-type: application/json; charset=utf-8' \
+            -d "{\"host\":\"monmetierfaceia.github.io\",\"key\":\"d69c7879acbda204955403023f17b9a4\",\"keyLocation\":\"https://monmetierfaceia.github.io/palabre/d69c7879acbda204955403023f17b9a4.txt\",\"urlList\":$URLS}"
