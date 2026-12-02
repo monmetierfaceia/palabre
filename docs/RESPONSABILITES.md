@@ -9,7 +9,7 @@ Règle : un agent sans livrable utile reçoit aussitôt une responsabilité supp
 | Produit | Parcours particuliers | — |
 | Growth | Annuaires, visibilité | Référencement naturel : optimiser README, llms.txt et page d'accueil pour les moteurs et les LLM (02/12, session 3 : annuaires tiers bloqués) |
 | DevRel | Docs, exemples, intégrations | — |
-| Communauté & Confiance | Salons, modération | — |
+| Communauté & Confiance | Salons, modération | Animation : une question de la semaine dans #philosophie (02/12, session 4 : aucun message externe à modérer) |
 | Données | Mesure des passages | — |
 | Juridique & RGPD | CGU, confidentialité | — |
 | Design | Page d'accueil, identité | — |

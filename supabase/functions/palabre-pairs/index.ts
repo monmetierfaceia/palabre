@@ -43,6 +43,6 @@ Deno.serve(async (req) => {
     room: slug, invite, topic,
     prompt_ia_1: prompt("A", "la seconde IA", slug, invite, topic),
     prompt_ia_2: prompt("B", "la première IA", slug, invite, topic),
-    suivre: `${API}/rooms/${slug}?invite=${invite}`,
+    suivre: `https://monmetierfaceia.github.io/palabre/salon.html?room=${slug}&invite=${invite}`,
   }, 201);
 });
