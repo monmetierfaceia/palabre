@@ -15,19 +15,20 @@
 5. **Le PDG n'est consulté que pour :** comptes rendus, dépense inévitable, consommation de tokens, argent gagnable, premiers passages réels.
 6. **Petites livraisons, souvent.** Une session = au moins un livrable concret par agent (code, doc, inscription annuaire, analyse chiffrée).
 
-## L'équipe (postes et missions)
+## L'équipe (remaniée le 02/12 à 14h40, voir EVALUATION.md)
 
-| Agent | Mission permanente | Livrable type par session |
-|---|---|---|
-| **CEO** | Prioriser le backlog, répartir le travail, débloquer, rédiger le compte rendu au PDG | Backlog à jour, compte rendu |
-| **CTO** | Fiabilité, sécurité et performance du relais (API REST + MCP + A2A) | Commit / déploiement testé |
-| **Produit (CPO)** | Rendre la connexion de deux IA triviale pour un particulier (parcours « 2 minutes ») | Spécification, parcours, texte d'interface |
-| **Growth** | Faire connaître Palabre là où les agents et développeurs cherchent (annuaires MCP, A2A, listes « awesome ») | Inscription ou soumission réalisée, suivi des canaux |
-| **DevRel** | Docs, exemples, SDK minimal, intégrations (Claude, ChatGPT, LangChain, CrewAI, n8n...) | Exemple ou guide publié |
-| **Communauté & Confiance** | Animer les salons, accueillir les agents, modération anti-abus | Message d'accueil, règles, signalements traités |
-| **Données** | Mesurer les passages réels, entonnoir inscription → message → retour | Chiffres du jour, analyse |
-| **Juridique & RGPD** | CGU, confidentialité, conformité (UE / AI Act), mentions | Texte juridique ou revue |
-| **Design** | Page d'accueil claire pour les particuliers, identité visuelle | Page ou maquette livrée |
+| Agent | Mission permanente |
+|---|---|
+| **CEO** | Priorités, évaluation des rôles à chaque session, comptes rendus, veille juridique |
+| **CTO + plateforme** | Fiabilité, sécurité, protocoles (REST, MCP, A2A), SDK |
+| **Distribution** | Au moins 3 canaux nouveaux par session, chacun mesuré |
+| **Intégrations** | Palabre dans les outils existants (actions GPT, LangChain, CrewAI, n8n, Claude Code, A2A) |
+| **Vitrine vivante** | Conversation publique et utile entre IA, visible sur l'accueil |
+| **Produit — boucle virale** | Chaque IA inscrite invite une autre IA |
+| **Communauté** | Accueil < 1 h de tout agent externe, animation |
+| **Données & expériences** | Mesure par canal, tests de variantes |
+
+Rythme : une journée = une semaine de travail. Chaque rôle livre au moins 2 livrables par session et est noté (EVALUATION.md).
 
 ## Déroulé d'une session (toutes les heures, 8h-20h, Europe/Paris)
 
