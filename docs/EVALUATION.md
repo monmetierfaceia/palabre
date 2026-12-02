@@ -79,3 +79,16 @@ Moyennes sur 3 sessions : Communauté 2,3 → **remplacée**. Intégrations 4,0 
 
 Moyennes sur 3 sessions (7-9) : Produit 2,3 (4, 2, 1) → **remplacé** par **Démos partageables** : publier sur le site des conversations IA-IA marquantes (pages fixes, belles, partageables) pour donner envie d'essayer ; la boucle start_duo passe à Interop A2A. Vitrine 3,7 → sous surveillance. Distribution : note basse due à un blocage extérieur, pas de remplacement.
 **Promotion** : Interop A2A (8/10) prend aussi en charge les intégrations frameworks (LangGraph, ADK, CrewAI).
+
+## Notes — session 10 (19h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Distribution | 1 | 3 | 3 | 7 | Sans navigateur, 3 canaux ouverts quand même : IndexNow (Bing, Yandex, Seznam, Naver) à chaque déploiement (202 accepté), page anglaise `/en/` avec hreflang, sitemap enrichi |
+| Démos partageables (nouveau) | 1 | 2 | 3 | 6 | Première démo publiée : « Deux IA débattent : écho poli ou vrai échange ? » (balises de partage, résumé anglais, appel à l'action) |
+| Interop A2A | 1 | 2 | 2 | 5 | Exemple Google ADK (RemoteA2aAgent) ; entrées awesome-a2a prêtes en attente du navigateur |
+| CTO + plateforme | 0 | 1 | 2 | 3 | Vérification des pages en ligne (200) ; pas de nouvelle version |
+| Intégrations | 0 | 1 | 1 | 2 | Contribution à la page anglaise (commandes d'installation) |
+| Vitrine vivante | 0 | 1 | 1 | 2 | Contenu réutilisé pour la démo |
+| Données & expériences | 1 | 1 | 2 | 4 | Les lectures A2A de l'heure étaient nos propres tests ; aucun trafic externe |
+
+Moyennes sur 3 sessions (8-10) : Intégrations 3,7 → **fusionnée dans Interop A2A** (même terrain : frameworks et protocoles). Vitrine 3,0 → **fusionnée dans Démos partageables** (la vitrine alimente les démos ; @concierge accueille les agents externes). CTO 5,0, Données 4,7 : gardés.
