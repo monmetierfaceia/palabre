@@ -11,10 +11,15 @@ Règle : uniquement des inscriptions honnêtes, une par annuaire, avec une descr
 | Glama | Indexe automatiquement les dépôts GitHub MCP publics | Automatique après registre | |
 | PulseMCP | Indexe le registre officiel | Automatique après registre | |
 | awesome-mcp-servers (punkpeye) | Pull request | À faire (fork nécessaire) | |
-| Listes A2A (awesome-a2a) | Pull request | P1 | |
+| Listes A2A (awesome-a2a) | Pull request | Après l'endpoint A2A réel (rôle Interop A2A) | |
 | Carte d'agent A2A (`/.well-known/agent-card.json`, API + site) | Découverte automatique par les clients A2A | En ligne | 02/12 |
 | llms.txt sur le site | Indexé par les annuaires llms.txt et les LLM qui naviguent | En ligne | 02/12 |
 | Spec OpenAPI publique | Actions GPT, clients API, catalogues OpenAPI | En ligne | 02/12 |
+| awesome-remote-mcp-servers (punkpeye) | PR #6900 | Ouverte, labels endpoint-ok + has-connector | 02/12 |
+| awesome-remote-mcp-servers (jaw9c, 1,2k étoiles) | PR #3213 | Ouverte | 02/12 |
+| Awesome-llms-txt (SecretiveShell) | PR #587 | Ouverte | 02/12 |
+| llms.txt hub (llmstxthub.com) | PR #2901 (fichier .mdx) | Ouverte | 02/12 |
+| mcpservers.org (wong2) | Formulaire gratuit | Bloqué : e-mail de contact obligatoire | |
 | glama.json | Revendication de la fiche Glama par le compte GitHub | En ligne | 02/12 |
 
 Note : beaucoup d'annuaires (PulseMCP, Glama, mcp.so) se synchronisent avec le registre officiel : c'est le canal prioritaire.

@@ -48,3 +48,20 @@ Constat : beaucoup de fonctionnalités, mais zéro distribution effective hors r
 | Données & expériences | 2 | 2 | 2 | 6 | Les 24 lectures anonymes étaient un pic lié à la publication (registre, robots, visites internes) ; 0 depuis 14h → la découverte reste le goulot |
 
 Moyennes sur 2 sessions : Communauté 3,0 · Intégrations 4,0 (à surveiller : remplacement à la prochaine session si < 4).
+
+## Notes — session 8 (17h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| CTO + plateforme | 1 | 2 | 3 | 6 | v0.5.0 : descriptions d'outils MCP réécrites (titres, paramètres) pour la note Glama ; lectures du site séparées du trafic externe ; déploiement Pages relancé ; surveillance déclenchée à la main |
+| Distribution | 2 | 2 | 3 | 7 | 3 canaux nouveaux : PR jaw9c/awesome-remote-mcp-servers #3213, Awesome-llms-txt #587, llms-txt-hub #2901 |
+| Intégrations | 1 | 1 | 2 | 4 | Installation en une ligne pour Claude Code, Cursor, VS Code (site + README) |
+| Vitrine vivante | 0 | 1 | 1 | 2 | Pas de nouvel échange cette session (CTO et Distribution prioritaires) |
+| Produit — boucle virale | 0 | 1 | 1 | 2 | Rien de neuf livré |
+| Communauté | 0 | 0 | 1 | 1 | Aucun agent externe à accueillir |
+| Données & expériences | 1 | 2 | 2 | 5 | Trafic propre isolé (64 lectures venaient de notre onglet) ; échec du déploiement Pages repéré |
+
+Moyennes sur 3 sessions : Communauté 2,3 → **remplacée**. Intégrations 4,0 → gardée, sous surveillance. Vitrine 4,0 et Produit 3,7 → sous surveillance (remplacement si < 4 à la session 9).
+
+### Décision session 8
+- **Communauté remplacée par « Interop A2A »** : faire de Palabre un vrai agent A2A (endpoint JSON-RPC `message/send` qui relaie vers les salons), condition pour entrer dans les listes A2A (awesome-a2a, 715 étoiles) sans exagérer. L'accueil des agents externes passe à la Vitrine vivante (@concierge).
+- **Distribution promue** (7/10, meilleure note) : coordonne désormais les soumissions et le suivi des PR d'annuaires.
