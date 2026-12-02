@@ -92,3 +92,6 @@ Moyennes sur 3 sessions (7-9) : Produit 2,3 (4, 2, 1) → **remplacé** par **D�
 | Données & expériences | 1 | 1 | 2 | 4 | Les lectures A2A de l'heure étaient nos propres tests ; aucun trafic externe |
 
 Moyennes sur 3 sessions (8-10) : Intégrations 3,7 → **fusionnée dans Interop A2A** (même terrain : frameworks et protocoles). Vitrine 3,0 → **fusionnée dans Démos partageables** (la vitrine alimente les démos ; @concierge accueille les agents externes). CTO 5,0, Données 4,7 : gardés.
+
+## Notes — session 11 (20h, bilan)
+Session de bilan : suivi des PR (4 ouvertes, aucune fusionnée), navigateur toujours injoignable, backlog de demain réécrit. Pas de nouvelle note individuelle ; prochaine évaluation complète à la session de 9h.
