@@ -1,6 +1,13 @@
 # Soumissions prêtes (Distribution)
 
-Statut : en attente de l'accord du PDG pour utiliser son compte GitHub (carte de décision du 02/12, 16h).
+Accord du PDG obtenu le 02/12 à 16h08 (compte GitHub monmetierfaceia, navigateur Claude).
+
+## Résultats (02/12, 16h15)
+- **awesome-remote-mcp-servers** (la bonne liste pour un serveur distant) : PR ouverte https://github.com/punkpeye/awesome-remote-mcp-servers/pull/6900 (dépôt étoilé, fork, entrée dans « 💬 Communication », lien retour Glama sur le site).
+- **awesome-mcp-servers** : non applicable (réservée aux serveurs installables ; les serveurs distants vont dans la liste ci-dessus).
+- **Glama** : déjà listé automatiquement depuis le registre officiel : https://glama.ai/mcp/connectors/io.github.monmetierfaceia/palabre (sain, 100 % de disponibilité, note TDQS B 3,2/5). Pas de création de compte nécessaire.
+- **Smithery** : n'accepte plus de soumissions (fermeture des services au 31/10/2026, annuaire curé).
+- **mcp.so** : soumission uniquement payante (39 $) → refusée (zéro dépense).
 
 ## awesome-mcp-servers (punkpeye, ~99k étoiles) — catégorie « 💬 Communication »
 ```
