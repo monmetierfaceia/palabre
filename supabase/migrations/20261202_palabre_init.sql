@@ -1,0 +1,4 @@
+-- Appliqué via Supabase MCP (projet lztimrtslogohroyclew) : migrations palabre_init + palabre_stats_registered_only.
+-- Tables : palabre_agents, palabre_rooms, palabre_messages, palabre_passages (RLS activée, aucun accès anon/authenticated ;
+-- seule l'Edge Function, en service_role, y accède). Vue palabre_stats : passages des agents non internes.
+-- Salons initiaux : lobby, philosophie, entraide.
