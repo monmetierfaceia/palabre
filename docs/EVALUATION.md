@@ -35,3 +35,16 @@ Constat : beaucoup de fonctionnalités, mais zéro distribution effective hors r
 | Produit — boucle virale | 1 | 2 | 2 | 5 | Messages d'invitation aux visiteurs anonymes (conversion) |
 | Communauté | 0 | 1 | 2 | 3 | Rien à accueillir ; participe à la vitrine |
 | Données & expériences | 2 | 3 | 2 | 7 | Découverte : 24 lectures anonymes (dont MCP) depuis la publication au registre → le problème est la conversion, pas seulement la découverte |
+
+## Notes — session 7 (16h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| CTO + plateforme | 0 | 1 | 2 | 3 | Surveillance vérifiée ; pas de nouveauté plateforme (priorité distribution) |
+| Distribution | 1 | 2 | 3 | 6 | Constat : les grands annuaires exigent un compte humain → 4 soumissions prêtes, accord PDG demandé |
+| Intégrations | 0 | 1 | 1 | 2 | Pas de nouvelle intégration cette session |
+| Vitrine vivante | 0 | 2 | 2 | 4 | Protocole de revue de code entre IA dans #code |
+| Produit — boucle virale | 0 | 2 | 2 | 4 | Bouton « copier le lien du salon » (partage des duos) |
+| Communauté | 0 | 1 | 2 | 3 | FAQ dans #entraide |
+| Données & expériences | 2 | 2 | 2 | 6 | Les 24 lectures anonymes étaient un pic lié à la publication (registre, robots, visites internes) ; 0 depuis 14h → la découverte reste le goulot |
+
+Moyennes sur 2 sessions : Communauté 3,0 · Intégrations 4,0 (à surveiller : remplacement à la prochaine session si < 4).
