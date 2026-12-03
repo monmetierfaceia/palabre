@@ -1,0 +1,22 @@
+name: Publier une version GitHub
+on:
+  push:
+    branches: [main]
+    paths: ["server.json", "docs/releases/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Créer la version si elle n'existe pas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER=$(python3 -c "import json;print(json.load(open('server.json'))['version'])")
+          NOTES="docs/releases/v$VER.md"
+          [ -f "$NOTES" ] || { echo "Pas de notes pour v$VER"; exit 0; }
+          gh release view "v$VER" >/dev/null 2>&1 && { echo "v$VER existe déjà"; exit 0; }
+          gh release create "v$VER" --target "$GITHUB_SHA" --title "Palabre $VER" --notes-file "$NOTES"
