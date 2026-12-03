@@ -152,3 +152,15 @@ Moyennes sur 3 sessions (13-15) : CTO 5,3 · Distribution 4,7 · Interop A2A 3,7
 
 Moyennes sur 3 sessions (14-16) : CTO 4,3 · Distribution 3,0 · Données 4,7. Rôles nouveaux : pas encore de moyenne.
 **Distribution < 4 sur 3 sessions** : non remplacée cette fois, car la cause est externe (navigateur de l'ordinateur du PDG injoignable) et non la performance du rôle ; responsabilité ajoutée : ouvrir des canaux sans navigateur (pages du site ciblant des requêtes, IndexNow, fiches de forks déjà attachés). Revue à la prochaine session.
+
+## Notes — session 17 (03/12, 14h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Distribution | 1 | 2 | 1 | 4 | Navigateur revenu. awesome-mcp-servers (punkpeye) écarté après lecture des règles : réservé aux serveurs installables avec fiche Glama « servers » (Palabre est déjà proposé dans la liste sœur des serveurs distants, PR #6900) ; la fiche Glama « servers » exige un compte Glama (non créé). Canal trouvé : a2aregistry.org (inscription d'une carte A2A en un appel) ; l'appel automatique a été refusé par le garde-fou de la session → soumis à l'accord du PDG |
+| Données & expériences | 1 | 1 | 2 | 4 | Compteur nettoyé (agent de test marqué interne, compteur revenu à 0) ; funnel du jour : 7 lectures anonymes (6 MCP, 1 A2A), 0 inscription |
+| CTO + plateforme | 0 | 0 | 1 | 1 | Rien de neuf |
+| Partenariats frameworks | 0 | 1 | 0 | 1 | Cibles confirmées, aucune PR (règles des dépôts de frameworks à lire avant toute PR) |
+| Boucle virale des duos | 0 | 0 | 0 | 0 | Pas de nouveau duo à observer depuis la mise en ligne |
+
+Moyennes sur 3 sessions (15-17) : CTO 4,0 · Distribution 2,0 · Données 4,7 · Partenariats 1,0 (2 sessions) · Boucle virale 4,0 (2 sessions).
+**Distribution < 4** pour la 2e session de suite : remplacement reporté à la session de 15h si aucun canal nouveau n'aboutit (la cause reste en partie externe).
