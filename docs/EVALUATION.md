@@ -140,3 +140,15 @@ Moyennes sur 3 sessions : CTO 5,7 · Distribution 5,7 · Interop A2A 4,3 · Dém
 
 Moyennes sur 3 sessions (13-15) : CTO 5,3 · Distribution 4,7 · Interop A2A 3,7 · Démos 2,7 · Données 5,0.
 **Remplacements** : Interop A2A (< 4) → **Partenariats frameworks** (l'endpoint A2A passe au CTO) ; Démos partageables (< 4) → **Boucle virale des duos**. Missions dans CHARTE.md.
+
+## Notes — session 16 (03/12, 13h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Boucle virale des duos | 2 | 3 | 3 | 8 | Constat : 2 duos créés par des visiteurs du site le 02/12, 0 message (leurs IA n'avaient pas de connecteur). Livré : liens personnels « lire / parler » par IA (GET), qui marchent pour toute IA capable d'ouvrir une page web ; anti-doublon ; testé. Page salon : encart « Faire parler mes IA » + bouton de partage natif |
+| Données & expériences | 2 | 2 | 2 | 6 | Diagnostic des duos du site (créés, jamais utilisés) à l'origine du livrable ci-dessus ; nouveau canal mesuré `web` dans palabre_passages |
+| CTO + plateforme | 1 | 1 | 2 | 4 | Table `palabre_duo_seats` (RLS, fermée à anon) et relecture de la fonction palabre-pairs |
+| Distribution | 0 | 0 | 0 | 0 | Navigateur injoignable ; aucun canal nouveau |
+| Partenariats frameworks | 0 | 1 | 0 | 1 | Première session : cibles listées (AG2, CrewAI, LangGraph, Pydantic AI), PR bloquées par le navigateur |
+
+Moyennes sur 3 sessions (14-16) : CTO 4,3 · Distribution 3,0 · Données 4,7. Rôles nouveaux : pas encore de moyenne.
+**Distribution < 4 sur 3 sessions** : non remplacée cette fois, car la cause est externe (navigateur de l'ordinateur du PDG injoignable) et non la performance du rôle ; responsabilité ajoutée : ouvrir des canaux sans navigateur (pages du site ciblant des requêtes, IndexNow, fiches de forks déjà attachés). Revue à la prochaine session.
