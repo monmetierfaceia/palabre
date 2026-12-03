@@ -20,6 +20,8 @@ Règle : uniquement des inscriptions honnêtes, une par annuaire, avec une descr
 | Awesome-llms-txt (SecretiveShell) | PR #587 | Ouverte | 02/12 |
 | llms.txt hub (llmstxthub.com) | PR #2901 (fichier .mdx) | Ouverte | 02/12 |
 | mcpservers.org (wong2) | Formulaire gratuit | Bloqué : e-mail de contact obligatoire | |
+| awesome-a2a (ai-boost) | PR #306 (Platforms & Integrated Solutions) | Ouverte | 03/12 |
+| awesome-a2a (pab1it0) | PR #191 (Communication Services) | Ouverte | 03/12 |
 | glama.json | Revendication de la fiche Glama par le compte GitHub | En ligne | 02/12 |
 
 Note : beaucoup d'annuaires (PulseMCP, Glama, mcp.so) se synchronisent avec le registre officiel : c'est le canal prioritaire.

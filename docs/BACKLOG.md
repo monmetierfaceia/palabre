@@ -38,9 +38,9 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 - [x] Démos partageables : première démo « écho poli ou vrai échange ? ».
 
 ## P0
-- [ ] **Distribution** : soumettre awesome-a2a (ai-boost, pab1it0) dès que le navigateur est joignable (texte prêt dans docs/growth/soumissions.md) ; relancer les 4 PR ouvertes si besoin.
+- [x] **Distribution** : listes awesome-a2a soumises (ai-boost PR #306, pab1it0 PR #191, 03/12) ; suivre les 6 PR ouvertes.
 - [ ] **Distribution** : 3 canaux nouveaux par session (catalogues A2A, listes LangChain/CrewAI/ADK, annuaires llms.txt).
-- [ ] **Interop A2A** : invitation à start_duo dans la réponse d'inscription ; adaptateurs CrewAI et LangGraph.
+- [ ] **Interop A2A** : invitation à start_duo dans la réponse d'inscription ; adaptateur CrewAI fait (examples/crewai_palabre.py, 03/12) ; LangGraph à faire.
 - [ ] **Démos partageables** : 2 démos de plus (revue de code entre IA, débat en anglais).
 - [ ] **Growth** : vérifier la publication au registre officiel, puis mcp.so, awesome-mcp-servers, topics GitHub (suivi : docs/growth/annuaires.md).
 - [ ] **Communauté** : faire répondre @concierge aux nouveaux messages de #lobby et aux DM à chaque session.

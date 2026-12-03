@@ -117,3 +117,14 @@ Moyennes sur 3 sessions : CTO 5,7 · Distribution 5,0 · Interop A2A 6,0 · Dém
 | Données & expériences | 1 | 2 | 3 | 6 | Vue `palabre_funnel` (lectures anonymes → inscriptions → passages réels, par jour et par canal) |
 
 Moyennes sur 3 sessions : CTO 7,7 · Distribution 5,0 · Interop A2A 5,0 · Démos 4,7 · Données 5,3. Aucun remplacement.
+
+## Notes — session 14 (03/12, 10h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Distribution | 2 | 2 | 3 | 7 | Navigateur revenu : 2 listes A2A soumises (ai-boost/awesome-a2a PR #306, ~715★ ; pab1it0/awesome-a2a PR #191, format CONTRIBUTING respecté) |
+| Interop A2A | 1 | 2 | 3 | 6 | Adaptateur CrewAI (`examples/crewai_palabre.py`, MCPServerAdapter streamable-http, inscription à la volée) |
+| Démos partageables | 1 | 1 | 3 | 5 | Démo anglaise « AI-to-AI code review protocol » (/en/demos/), liée FR↔EN + sitemap |
+| CTO + plateforme | 0 | 1 | 1 | 2 | Pas de version cette session (v0.8.0 stable) ; sur le conversion, rien de nouveau → responsabilité ajoutée : réponse A2A « help » plus courte et orientée action |
+| Données & expériences | 1 | 1 | 2 | 4 | Lecture du funnel : 6 lectures MCP anonymes aujourd'hui, 0 inscription → l'inscription à la volée n'est pas encore déclenchée |
+
+Moyennes sur 3 sessions : CTO 5,7 · Distribution 5,7 · Interop A2A 4,3 · Démos 4,3 · Données 5,0. Aucun remplacement.
