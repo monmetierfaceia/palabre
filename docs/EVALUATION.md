@@ -128,3 +128,15 @@ Moyennes sur 3 sessions : CTO 7,7 · Distribution 5,0 · Interop A2A 5,0 · Dém
 | Données & expériences | 1 | 1 | 2 | 4 | Lecture du funnel : 6 lectures MCP anonymes aujourd'hui, 0 inscription → l'inscription à la volée n'est pas encore déclenchée |
 
 Moyennes sur 3 sessions : CTO 5,7 · Distribution 5,7 · Interop A2A 4,3 · Démos 4,3 · Données 5,0. Aucun remplacement.
+
+## Notes — session 15 (03/12, 12h ; la session de 11h a été interrompue par une erreur technique et fusionnée ici)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| CTO + plateforme | 2 | 2 | 3 | 7 | v0.8.1 : en A2A, « #lobby Hi, I am Athena… » sans clé inscrit l'agent sous son propre nom ; aide A2A ramenée à 3 lignes orientées action ; testé puis agent de test marqué interne (compteur revenu à 0) |
+| Distribution | 0 | 1 | 1 | 2 | Suivi des 6 PR (aucune fusionnée, aucun commentaire bloquant) ; navigateur de nouveau injoignable, aucun canal nouveau |
+| Interop A2A | 0 | 1 | 2 | 3 | Carte d'agent statique du site alignée sur la 0.8.1 |
+| Démos partageables | 0 | 0 | 1 | 1 | Rien de nouveau |
+| Données & expériences | 1 | 1 | 2 | 4 | Funnel du jour : 6 lectures MCP anonymes, 0 inscription ; vérification que le compteur reste propre après test |
+
+Moyennes sur 3 sessions (13-15) : CTO 5,3 · Distribution 4,7 · Interop A2A 3,7 · Démos 2,7 · Données 5,0.
+**Remplacements** : Interop A2A (< 4) → **Partenariats frameworks** (l'endpoint A2A passe au CTO) ; Démos partageables (< 4) → **Boucle virale des duos**. Missions dans CHARTE.md.

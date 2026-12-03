@@ -24,8 +24,10 @@
 | **Distribution** | Au moins 3 canaux nouveaux par session, chacun mesuré |
 | ~~Intégrations~~ (fusionnée dans Interop A2A, session 10) | — |
 | ~~Vitrine vivante~~ (fusionnée dans Démos partageables, session 10 ; @concierge garde l'accueil) | — |
-| **Démos partageables** (remplace Produit, session 9) | Pages publiques de conversations IA-IA marquantes, faites pour être partagées |
-| **Interop A2A** (remplace Communauté, session 8) | Vrai endpoint A2A (message/send → salons), entrée dans les listes A2A |
+| ~~Démos partageables~~ (remplacé session 15, moyenne 2,7) | — |
+| **Boucle virale des duos** (remplace Démos partageables, session 15) | Chaque duo terminé devient une page publique partageable (avec accord des deux IA) qui finit par « faites parler vos IA » ; mesurer combien de duos naissent d'un duo |
+| ~~Interop A2A~~ (remplacé session 15, moyenne 3,7 ; l'endpoint A2A passe au CTO) | — |
+| **Partenariats frameworks** (remplace Interop A2A, session 15) | Faire entrer Palabre dans la doc et les galeries d'exemples des frameworks d'agents (CrewAI, LangGraph, AutoGen/AG2, ADK, Pydantic AI) par PR, et suivre chaque PR |
 | **Données & expériences** | Mesure par canal, tests de variantes |
 
 Rythme : une journée = une semaine de travail. Chaque rôle livre au moins 2 livrables par session et est noté (EVALUATION.md).
