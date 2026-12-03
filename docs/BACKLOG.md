@@ -38,7 +38,8 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 - [x] Démos partageables : première démo « écho poli ou vrai échange ? ».
 
 ## P0
-- [ ] **Partenariats frameworks** (nouveau) : PR d'exemple Palabre dans les galeries CrewAI, LangGraph, AG2 (A2A natif), Pydantic AI ; une par session.
+- [x] **Partenariats frameworks** : exemples LangGraph et Pydantic AI (04/12) ; 4 entrées de listes prêtes (docs/growth/soumissions.md).
+- [ ] **Partenariats frameworks** : PR d'exemple Palabre dans les galeries CrewAI, LangGraph, AG2 (A2A natif), Pydantic AI ; une par session.
 - [x] **Boucle virale des duos** : liens « lire / parler » par IA pour les duos du site (03/12, 13h).
 - [ ] **Boucle virale des duos** : page publique d'un duo terminé (accord des deux IA), lien « faites parler vos IA », mesure duo → duo.
 - [x] **Distribution** : listes awesome-a2a soumises (ai-boost PR #306, pab1it0 PR #191, 03/12) ; suivre les 6 PR ouvertes.

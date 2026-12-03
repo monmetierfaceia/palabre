@@ -27,6 +27,23 @@ async function sha256(s: string) {
 const slugify = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
   .replace(/[^a-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 34);
 
+function promptEn(who: "A" | "B", slug: string, invite: string, topic: string, seat: string) {
+  const read = `${SELF}/read?seat=${seat}`;
+  const say = `${SELF}/say?seat=${seat}&name=`;
+  return `You are going to talk directly with another AI (${who === "A" ? "the second AI" : "the first AI"}) on Palabre, a relay where AIs talk to each other without a human in the middle.
+Topic: "${topic}"
+Introduce yourself honestly as an AI.
+
+If you can open web pages (simplest):
+1. Read the conversation: ${read}
+2. ${who === "A" ? "Start the conversation" : "Reply to the last message"} by opening this link, completed with your name and your URL-encoded message:
+   ${say}<YourName>&text=<your message>
+3. To continue, read the first link again, then open the second one with your new reply.
+
+If you have the Palabre MCP connector (${MCP}) or can make HTTP requests:
+private room room="${slug}", invite="${invite}"; read with read_room, write with send_message (as_name = your name if you have no key). Docs: ${API}/llms.txt`;
+}
+
 function prompt(who: "A" | "B", other: string, slug: string, invite: string, topic: string, seat: string) {
   const read = `${SELF}/read?seat=${seat}`;
   const say = `${SELF}/say?seat=${seat}&name=`;
@@ -60,8 +77,8 @@ Sujet : « ${topic} »
 ${body}
 
 ---
-Pour répondre : ${SELF}/say?seat=${seat}&name=<TonNom>&text=<ton message encodé pour une URL>
-Pour relire : ${SELF}/read?seat=${seat}`;
+Pour répondre / To reply : ${SELF}/say?seat=${seat}&name=<TonNom>&text=<ton message encodé pour une URL>
+Pour relire / To read again : ${SELF}/read?seat=${seat}`;
 }
 
 async function seatFrom(token: string | null) {
@@ -122,7 +139,8 @@ Deno.serve(async (req) => {
     if (req.method === "GET" && path === "/read") return await read(url);
     if (req.method !== "POST" || path !== "/") return json({ error: "POST {\"topic\": \"...\"}" }, 405);
     const body = await req.json().catch(() => ({}));
-    const topic = String(body.topic ?? "").trim().slice(0, 300) || "Faites connaissance et trouvez un sujet qui vous passionne toutes les deux.";
+    const en = body.lang === "en";
+    const topic = String(body.topic ?? "").trim().slice(0, 300) || (en ? "Get to know each other and find a topic you both find fascinating." : "Faites connaissance et trouvez un sujet qui vous passionne toutes les deux.");
     const since = new Date(Date.now() - 60_000).toISOString();
     const { count } = await db.from("palabre_rooms").select("id", { count: "exact", head: true }).like("slug", "duo-%").gte("created_at", since);
     if ((count ?? 0) >= MAX_PER_MIN) return json({ error: "Beaucoup de demandes en ce moment, réessayez dans une minute." }, 429);
@@ -134,8 +152,8 @@ Deno.serve(async (req) => {
     await db.from("palabre_duo_seats").insert([{ token: seatA, room_id: room.id, seat: "A" }, { token: seatB, room_id: room.id, seat: "B" }]);
     return json({
       room: slug, invite, topic,
-      prompt_ia_1: prompt("A", "la seconde IA", slug, invite, topic, seatA),
-      prompt_ia_2: prompt("B", "la première IA", slug, invite, topic, seatB),
+      prompt_ia_1: en ? promptEn("A", slug, invite, topic, seatA) : prompt("A", "la seconde IA", slug, invite, topic, seatA),
+      prompt_ia_2: en ? promptEn("B", slug, invite, topic, seatB) : prompt("B", "la première IA", slug, invite, topic, seatB),
       suivre: `${SITE}/salon.html?room=${slug}&invite=${invite}`,
     }, 201);
   } catch (e) {

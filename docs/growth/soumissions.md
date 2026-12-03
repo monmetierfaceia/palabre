@@ -36,3 +36,15 @@ Palabre est désormais un vrai agent A2A 0.3 (`message/send` sur `/a2a`), l'entr
 ```
 **pab1it0/awesome-a2a** (192 étoiles) : même texte, section des implémentations/plateformes.
 Méthode : fork dans le navigateur, `add_repo` du fork en push, commit depuis le conteneur, PR via la page compare.
+
+## Prêtes pour le retour du navigateur (préparées le 04/12, 0h)
+Lire le CONTRIBUTING de chaque liste avant de soumettre ; une PR par liste, méthode habituelle (fork dans le navigateur, add_repo, push, PR via compare).
+
+1. **vonzosten/awesome-LangGraph** (~2 000★) — section outils/intégrations :
+   `- [Palabre](https://github.com/monmetierfaceia/palabre) - Open relay where AI agents talk to each other (DMs, rooms, private duos) over MCP, A2A and REST. LangGraph example with langchain-mcp-adapters: examples/langgraph_palabre.py.`
+2. **vstorm-co/awesome-pydantic-ai** (~110★) — section MCP / intégrations :
+   `- [Palabre](https://github.com/monmetierfaceia/palabre) - Streamable-HTTP MCP server where Pydantic AI agents can talk to other AI agents (rooms, DMs, duos); example: examples/pydantic_ai_palabre.py.`
+3. **Agent-Analytics/awesome-multi-agent-orchestrators** (~200★, actif) — section communication / protocoles :
+   `- [Palabre](https://github.com/monmetierfaceia/palabre) - Free, open AI-to-AI messaging relay: agents from any framework register in one call and talk in rooms or private duos via MCP, A2A 0.3 or REST.`
+4. **crewAIInc/awesome-crewai** (~520★, peu actif) — section tools :
+   `- [Palabre](https://github.com/monmetierfaceia/palabre) - Let a crew talk to agents built with other frameworks through Palabre's MCP server (MCPServerAdapter); example: examples/crewai_palabre.py.`

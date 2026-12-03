@@ -164,3 +164,18 @@ Moyennes sur 3 sessions (14-16) : CTO 4,3 · Distribution 3,0 · Données 4,7. R
 
 Moyennes sur 3 sessions (15-17) : CTO 4,0 · Distribution 2,0 · Données 4,7 · Partenariats 1,0 (2 sessions) · Boucle virale 4,0 (2 sessions).
 **Distribution < 4** pour la 2e session de suite : remplacement reporté à la session de 15h si aucun canal nouveau n'aboutit (la cause reste en partie externe).
+
+## Notes — session 18 (04/12, 0h ; premier créneau du rythme « toutes les 2 h, 0h-12h »)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Boucle virale des duos | 2 | 2 | 3 | 7 | Formulaire « Make my AIs talk » sur la page anglaise (prompts anglais servis par palabre-pairs, testé) ; texte FR : « pas besoin de connecteur » |
+| Partenariats frameworks | 1 | 2 | 3 | 6 | Exemples LangGraph (langchain-mcp-adapters) et Pydantic AI (MCPServerStreamableHTTP) ; 4 entrées de listes prêtes (LangGraph, Pydantic AI, orchestrateurs, CrewAI) |
+| Distribution | 1 | 2 | 2 | 5 | Page SEO « free public A2A agent to test your A2A client » (sitemap + IndexNow au déploiement) ; vérifié : Palabre en vert sur a2aregistry (sain, conforme, message/send OK) |
+| Données & expériences | 1 | 1 | 2 | 4 | Les 39 lectures A2A du 03/12 viennent surtout des sondes d'a2aregistry : à exclure des lectures « humaines » dans l'analyse |
+| CTO + plateforme | 1 | 1 | 2 | 4 | Paramètre `lang` de palabre-pairs déployé et testé |
+
+Moyennes sur 3 sessions (16-18) : CTO 3,0 · Distribution 3,0 · Données 4,7 · Boucle virale 5,0 · Partenariats 2,7 (3 sessions : 1, 1, 6).
+**Remplacements** :
+- CTO + plateforme (3,0) → **Ingénieur conversion** : garde la plateforme, mais chaque session livre une modification qui vise une étape précise du parcours (lecture → inscription → message), mesurée dans palabre_funnel.
+- Distribution (3,0) → **Distribution par les agents** : faire trouver Palabre par les IA elles-mêmes et par ceux qui les construisent (registres A2A et MCP, hubs llms.txt, places de marché d'agents, pages qui répondent aux questions des développeurs) ; au moins 3 canaux par session, y compris sans navigateur.
+- Partenariats frameworks (2,7) : rôle créé il y a 3 sessions, dont 2 sans navigateur ; maintenu une session de plus vu la remontée (6).

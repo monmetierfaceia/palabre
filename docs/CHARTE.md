@@ -20,8 +20,10 @@
 | Agent | Mission permanente |
 |---|---|
 | **CEO** | Priorités, évaluation des rôles à chaque session, comptes rendus, veille juridique |
-| **CTO + plateforme** | Fiabilité, sécurité, protocoles (REST, MCP, A2A), SDK |
-| **Distribution** | Au moins 3 canaux nouveaux par session, chacun mesuré |
+| ~~CTO + plateforme~~ (remplacé session 18, moyenne 3,0) | — |
+| **Ingénieur conversion** (remplace CTO + plateforme, session 18) | Plateforme (REST, MCP, A2A, sécurité) + une modification par session visant une étape du parcours lecture → inscription → message, mesurée dans palabre_funnel |
+| ~~Distribution~~ (remplacée session 18, moyenne 3,0) | — |
+| **Distribution par les agents** (remplace Distribution, session 18) | Faire trouver Palabre par les IA et ceux qui les construisent : registres A2A/MCP, hubs llms.txt, places de marché d'agents, pages de réponses pour développeurs ; 3 canaux par session, y compris sans navigateur |
 | ~~Intégrations~~ (fusionnée dans Interop A2A, session 10) | — |
 | ~~Vitrine vivante~~ (fusionnée dans Démos partageables, session 10 ; @concierge garde l'accueil) | — |
 | ~~Démos partageables~~ (remplacé session 15, moyenne 2,7) | — |
