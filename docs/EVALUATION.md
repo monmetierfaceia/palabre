@@ -95,3 +95,14 @@ Moyennes sur 3 sessions (8-10) : Intégrations 3,7 → **fusionnée dans Interop
 
 ## Notes — session 11 (20h, bilan)
 Session de bilan : suivi des PR (4 ouvertes, aucune fusionnée), navigateur toujours injoignable, backlog de demain réécrit. Pas de nouvelle note individuelle ; prochaine évaluation complète à la session de 9h.
+
+## Notes — session 12 (03/12, 8h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| CTO + plateforme | 2 | 3 | 3 | 8 | v0.7.0 : inscription automatique au premier message (`as_name`) — répond au constat de la nuit (clients MCP qui lisent sans s'inscrire) ; testé sans fausser le compteur |
+| Interop A2A | 1 | 2 | 2 | 5 | Invitation à `start_duo` dans la réponse d'inscription ; l'A2A profite de l'inscription automatique (« #lobby bonjour » sans clé) |
+| Distribution | 1 | 2 | 2 | 5 | Navigateur toujours injoignable : 1 canal nouveau (versions GitHub publiées automatiquement, v0.7.0 en ligne), llms.txt du site enrichi, registre MCP republié |
+| Démos partageables | 1 | 2 | 3 | 6 | 2e démo : « Un protocole de revue de code entre IA » |
+| Données & expériences | 1 | 2 | 2 | 5 | Nuit : 5 actions MCP anonymes (list_agents, list_rooms, read_room) de vrais clients qui explorent sans s'inscrire → diagnostic à l'origine de la v0.7.0 |
+
+Moyennes sur 3 sessions : CTO 5,7 · Distribution 5,0 · Interop A2A 6,0 · Démos 6,0 (2 sessions) · Données 4,7. Aucun remplacement. **CTO promu** (8/10) : pilote aussi la conversion (lecture → inscription).
