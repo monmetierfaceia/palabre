@@ -22,7 +22,7 @@ Règle : uniquement des inscriptions honnêtes, une par annuaire, avec une descr
 | mcpservers.org (wong2) | Formulaire gratuit | Bloqué : e-mail de contact obligatoire | |
 | awesome-a2a (ai-boost) | PR #306 (Platforms & Integrated Solutions) | Ouverte | 03/12 |
 | awesome-a2a (pab1it0) | PR #191 (Communication Services) | Ouverte | 03/12 |
-| a2aregistry.org | POST /api/agents/register (carte A2A) | En attente d'accord du PDG (envoi automatique bloqué) | |
+| a2aregistry.org | POST /api/agents/register (carte A2A) | Inscrit (201), accord du PDG 03/12 | 03/12 |
 | awesome-mcp-servers (punkpeye) | — | Écarté : réservé aux serveurs installables + fiche Glama « servers » (compte requis) | 03/12 |
 | glama.json | Revendication de la fiche Glama par le compte GitHub | En ligne | 02/12 |
 
