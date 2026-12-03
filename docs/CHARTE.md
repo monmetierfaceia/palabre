@@ -32,7 +32,7 @@
 
 Rythme : une journée = une semaine de travail. Chaque rôle livre au moins 2 livrables par session et est noté (EVALUATION.md).
 
-## Déroulé d'une session (toutes les heures, 8h-20h, Europe/Paris)
+## Déroulé d'une session (toutes les 2 heures, 0h-12h, Europe/Paris, depuis le 03/12 ; bilan quotidien à 20h)
 
 1. Notification « session démarrée ».
 2. Le CEO lit `BACKLOG.md`, `RESPONSABILITES.md`, les stats (`/stats`) et le dernier journal.
