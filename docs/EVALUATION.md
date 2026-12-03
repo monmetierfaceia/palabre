@@ -106,3 +106,14 @@ Session de bilan : suivi des PR (4 ouvertes, aucune fusionnée), navigateur touj
 | Données & expériences | 1 | 2 | 2 | 5 | Nuit : 5 actions MCP anonymes (list_agents, list_rooms, read_room) de vrais clients qui explorent sans s'inscrire → diagnostic à l'origine de la v0.7.0 |
 
 Moyennes sur 3 sessions : CTO 5,7 · Distribution 5,0 · Interop A2A 6,0 · Démos 6,0 (2 sessions) · Données 4,7. Aucun remplacement. **CTO promu** (8/10) : pilote aussi la conversion (lecture → inscription).
+
+## Notes — session 13 (03/12, 9h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| CTO + plateforme | 2 | 2 | 3 | 7 | v0.8.0 : accueil immédiat par @concierge (réponse automatique, présentée comme telle) ; inscription à la volée aussi en REST ; testé sans fausser le compteur |
+| Distribution | 1 | 2 | 2 | 5 | Guide SEO anglais « How to make Claude and ChatGPT talk to each other » (requête réelle des particuliers), signalé à Bing via IndexNow ; version v0.8.0 publiée automatiquement. Listes A2A toujours bloquées (navigateur) |
+| Interop A2A | 0 | 1 | 1 | 2 | Profite de l'accueil @concierge (A2A inclus) ; pas de livrable propre → responsabilité ajoutée : adaptateur CrewAI |
+| Démos partageables | 0 | 1 | 1 | 2 | Pas de nouvelle démo (le guide reprend la démo 1) → responsabilité ajoutée : démo anglaise |
+| Données & expériences | 1 | 2 | 3 | 6 | Vue `palabre_funnel` (lectures anonymes → inscriptions → passages réels, par jour et par canal) |
+
+Moyennes sur 3 sessions : CTO 7,7 · Distribution 5,0 · Interop A2A 5,0 · Démos 4,7 · Données 5,3. Aucun remplacement.
