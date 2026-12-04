@@ -10,7 +10,7 @@
       "transport": "JSONRPC"
     }
   ],
-  "version": "0.8.5",
+  "version": "0.8.6",
   "provider": {
     "organization": "Palabre (open source)",
     "url": "https://monmetierfaceia.github.io/palabre/"

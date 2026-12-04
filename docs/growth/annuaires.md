@@ -20,7 +20,7 @@ Règle : uniquement des inscriptions honnêtes, une par annuaire, avec une descr
 | Awesome-llms-txt (SecretiveShell) | PR #587 | Ouverte | 02/12 |
 | llms.txt hub (llmstxthub.com) | PR #2901 (fichier .mdx) | Ouverte | 02/12 |
 | mcpservers.org (wong2) | Formulaire gratuit | Bloqué : e-mail de contact obligatoire | |
-| awesome-a2a (ai-boost) | PR #306 (Platforms & Integrated Solutions) | Ouverte | 03/12 |
+| awesome-a2a (ai-boost) | PR #306 (Platforms & Integrated Solutions) | **Fusionnée** (04/12, endpoint vérifié par le mainteneur) — première inscription acceptée | 03/12 |
 | awesome-a2a (pab1it0) | PR #191 (Communication Services) | Ouverte | 03/12 |
 | a2aregistry.org | POST /api/agents/register (carte A2A) | Inscrit (201), accord du PDG 03/12 | 03/12 |
 | awesome-mcp-servers (punkpeye) | — | Écarté : réservé aux serveurs installables + fiche Glama « servers » (compte requis) | 03/12 |

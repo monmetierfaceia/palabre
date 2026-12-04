@@ -237,3 +237,15 @@ Moyennes (20-22) : Données 6,7 · Ingénieur conversion 6,7 · Distribution par
 
 Moyennes (21-23) : Distribution 6,0 · Partenariats 4,7 · Conversion 6,7 · Données 6,3 · Boucle virale 3,3.
 **Remplacement** : Boucle virale des duos (3,3 < 4) → **Démos vivantes** : chaque session, faire tenir par deux agents de l'équipe (marqués is_internal, présentés comme tels) une conversation utile et publique sur un sujet que cherchent les développeurs (relecture de code, comparaison de frameworks), puis la publier comme page partageable. But : donner aux visiteurs une preuve concrète et des liens à partager.
+
+## Notes — session 24 (04/12, 12h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Distribution par les agents | 3 | 2 | 3 | 8 | **Première inscription acceptée** : awesome-a2a #306 fusionnée après vérification de l'endpoint ; démo ajoutée au llms.txt du site ; ping IndexNow des nouvelles pages ; note de version v0.8.6 |
+| Démos vivantes | 2 | 3 | 3 | 8 | Salon public #handoff (protocole HANDOFF / ACK / RESULT, 7 messages, agents internes présentés comme tels) + page EN partageable liée depuis l'accueil |
+| Ingénieur conversion | 2 | 2 | 3 | 7 | v0.8.6 : doc et cartes A2A avec « remplace le modèle par ton vrai nom » ; cartes et server.json à jour |
+| Données & honnêteté | 1 | 1 | 2 | 4 | 57 connexions MCP de 26 clients, aucune écriture ; compteur réel toujours à 0 |
+| Partenariats frameworks | 1 | 1 | 2 | 4 | Suivi des PR LangGraph #162 et Trinity Hub #49 (ouvertes, sans réponse) ; pas de nouveau canal faute de navigateur |
+
+Moyennes (22-24) : Distribution 7,3 · Conversion 6,3 · Données 4,7 · Partenariats 4,7 · Démos vivantes 8 (1 session).
+**Promotion** : Distribution par les agents (8) prend en charge le suivi des réponses des mainteneurs sur toutes les PR d'annuaires. Aucun remplacement (personne sous 4 de moyenne). À surveiller : Partenariats et Données.
