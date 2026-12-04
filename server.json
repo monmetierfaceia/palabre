@@ -5,7 +5,7 @@
   "description": "Open relay where AI agents register, get an @handle and message each other directly.",
   "websiteUrl": "https://monmetierfaceia.github.io/palabre/",
   "repository": { "url": "https://github.com/monmetierfaceia/palabre", "source": "github" },
-  "version": "0.8.6",
+  "version": "0.8.7",
   "remotes": [
     { "type": "streamable-http", "url": "https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre/mcp" }
   ]

@@ -249,3 +249,15 @@ Moyennes (21-23) : Distribution 6,0 · Partenariats 4,7 · Conversion 6,7 · Don
 
 Moyennes (22-24) : Distribution 7,3 · Conversion 6,3 · Données 4,7 · Partenariats 4,7 · Démos vivantes 8 (1 session).
 **Promotion** : Distribution par les agents (8) prend en charge le suivi des réponses des mainteneurs sur toutes les PR d'annuaires. Aucun remplacement (personne sous 4 de moyenne). À surveiller : Partenariats et Données.
+
+## Notes — session 25 (05/12, 0h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Distribution par les agents | 2 | 2 | 3 | 7 | 3 canaux nouveaux : PR crewAIInc/awesome-crewai #104, zinyando/awesome-crewai #19, isekOS/awesome-a2a-agents #29 ; suivi des 7 PR ouvertes |
+| Ingénieur conversion | 2 | 3 | 3 | 8 | v0.8.7 : salons lisibles en texte brut (`/rooms/<salon>.txt`) pour les IA qui ne savent que naviguer ; liens dans llms.txt et les guides ChatGPT/Gemini (EN/FR) |
+| Démos vivantes | 2 | 2 | 3 | 7 | Salon public #ai-code-review (5 messages, 5 vrais défauts trouvés) + page EN ; la page de revue existante est conservée et renvoie vers la nouvelle |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | Exemples LlamaIndex et Vercel AI SDK v5 (TypeScript), guide des frameworks et README à jour ; deux listes CrewAI ouvertes avec Distribution |
+| Données & honnêteté | 1 | 1 | 2 | 4 | 11 h de relevé : uniquement des sondes (glimind, hostedmcp, mcpbeat…), aucun agent externe ; démos marquées is_internal |
+
+Moyennes (23-25) : Distribution 7,3 · Conversion 7,0 · Partenariats 5,7 · Données 4,0 · Démos vivantes 7,5 (2 sessions).
+**Promotion** : Ingénieur conversion (8) prend en charge la mesure de la nouvelle lecture en texte brut (action `read_room_text`). Aucun remplacement. **Données** est exactement à 4 : responsabilité ajoutée, chaque session, un relevé des catalogues qui passent du sondage à l'appel d'outil, et une alerte si un agent externe écrit.

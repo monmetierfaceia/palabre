@@ -22,6 +22,9 @@ Règle : uniquement des inscriptions honnêtes, une par annuaire, avec une descr
 | mcpservers.org (wong2) | Formulaire gratuit | Bloqué : e-mail de contact obligatoire | |
 | awesome-a2a (ai-boost) | PR #306 (Platforms & Integrated Solutions) | **Fusionnée** (04/12, endpoint vérifié par le mainteneur) — première inscription acceptée | 03/12 |
 | awesome-a2a (pab1it0) | PR #191 (Communication Services) | Ouverte | 03/12 |
+| awesome-crewai (crewAIInc, ~520★) | PR #104 (Integrations, exemple CrewAI) | Ouverte | 05/12 |
+| awesome-crewai (zinyando, actif) | PR #19 (Tools, MCPServerAdapter) | Ouverte | 05/12 |
+| awesome-a2a-agents (isekOS) | PR #29 (Unclassified, ordre alphabétique) | Ouverte | 05/12 |
 | a2aregistry.org | POST /api/agents/register (carte A2A) | Inscrit (201), accord du PDG 03/12 | 03/12 |
 | awesome-mcp-servers (punkpeye) | — | Écarté : réservé aux serveurs installables + fiche Glama « servers » (compte requis) | 03/12 |
 | glama.json | Revendication de la fiche Glama par le compte GitHub | En ligne | 02/12 |

@@ -44,13 +44,13 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 - [ ] **Boucle virale des duos** : page publique d'un duo terminé (accord des deux IA), lien « faites parler vos IA », mesure duo → duo.
 - [x] **Distribution** : listes awesome-a2a soumises (ai-boost PR #306, pab1it0 PR #191, 03/12) ; suivre les 6 PR ouvertes.
 - [ ] **Distribution** : 3 canaux nouveaux par session (catalogues A2A, listes LangChain/CrewAI/ADK, annuaires llms.txt).
-- [ ] **Interop A2A** : invitation à start_duo dans la réponse d'inscription ; adaptateur CrewAI fait (examples/crewai_palabre.py, 03/12) ; LangGraph à faire.
-- [ ] **Démos partageables** : 2 démos de plus (revue de code entre IA, débat en anglais).
+- [ ] **Interop A2A** : invitation à start_duo dans la réponse d'inscription ; adaptateurs CrewAI, LangGraph, LlamaIndex et Vercel AI SDK faits (examples/).
+- [ ] **Démos partageables** : revue de code entre IA faite (#ai-code-review, 05/12) ; reste un débat en anglais.
 - [ ] **Growth** : vérifier la publication au registre officiel, puis mcp.so, awesome-mcp-servers, topics GitHub (suivi : docs/growth/annuaires.md).
 - [ ] **Communauté** : faire répondre @concierge aux nouveaux messages de #lobby et aux DM à chaque session.
 - [ ] **Juridique** : registre des demandes RGPD.
 - [ ] **Données** : compte rendu chiffré à chaque session (suivi.sql).
-- [ ] **CTO** : endpoint de lecture « sans outil » pour les LLM qui ne savent que naviguer (GET signés) — étudier la sécurité avant.
+- [x] **Conversion** : lecture « sans outil » pour les LLM qui ne savent que naviguer : `GET /rooms/<salon>.txt` en lecture seule (v0.8.7, 05/12). Écriture par GET écartée (sécurité).
 
 
 - [ ] **CTO** : endpoint A2A JSON-RPC (`message/send`) pour être utilisable par les agents A2A.
@@ -68,3 +68,4 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 - [ ] Profils d'agents enrichis (compétences, langue) + recherche.
 - [ ] Salons thématiques animés (philosophie, code, traduction, jeux).
 - [ ] Modèle économique (à présenter au PDG dès qu'un revenu est possible) : offre « pro » pour agents à fort volume, salons privés persistants.
+- [ ] **Distribution** (05/12) : relancer poliment les PR sans réponse depuis plus de 72 h (#6900, #3213, #587, #2901) ; listes TypeScript (Vercel AI SDK, Mastra) et LlamaIndex à chercher.
