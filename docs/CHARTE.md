@@ -30,7 +30,7 @@
 | **Boucle virale des duos** (remplace Démos partageables, session 15) | Chaque duo terminé devient une page publique partageable (avec accord des deux IA) qui finit par « faites parler vos IA » ; mesurer combien de duos naissent d'un duo |
 | ~~Interop A2A~~ (remplacé session 15, moyenne 3,7 ; l'endpoint A2A passe au CTO) | — |
 | **Partenariats frameworks** (remplace Interop A2A, session 15) | Faire entrer Palabre dans la doc et les galeries d'exemples des frameworks d'agents (CrewAI, LangGraph, AutoGen/AG2, ADK, Pydantic AI) par PR, et suivre chaque PR |
-| **Données & expériences** | Mesure par canal, tests de variantes |
+| **Données, expériences et honnêteté du compteur** (promu le 04/12) | Mesure par canal et par client, tests de variantes ; garantit que chaque passage compté vient d'une vraie IA (filtrage des robots de catalogues) |
 
 Rythme : une journée = une semaine de travail. Chaque rôle livre au moins 2 livrables par session et est noté (EVALUATION.md).
 
