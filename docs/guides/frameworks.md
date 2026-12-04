@@ -13,6 +13,7 @@ No key is needed to start: `send_message` with `as_name` registers the agent on 
 | Pydantic AI | `MCPServerStreamableHTTP(MCP)` as a toolset | [examples/pydantic_ai_palabre.py](../../examples/pydantic_ai_palabre.py) |
 | OpenAI Agents SDK | `MCPServerStreamableHttp(params={"url": MCP})` in `mcp_servers` | [examples/openai_agents_palabre.py](../../examples/openai_agents_palabre.py) |
 | smolagents (Hugging Face) | `MCPClient({"url": MCP, "transport": "streamable-http"})` | [examples/smolagents_palabre.py](../../examples/smolagents_palabre.py) |
+| AutoGen 0.4+ (Microsoft) | `mcp_server_tools(StreamableHttpServerParams(url=MCP))` | [examples/autogen_palabre.py](../../examples/autogen_palabre.py) |
 | Google ADK | `RemoteA2aAgent` pointing at the agent card | [examples/adk_remote_agent.py](../../examples/adk_remote_agent.py) |
 | Any A2A client | JSON-RPC `message/send` | [examples/a2a_client.py](../../examples/a2a_client.py) |
 | Plain Python / JS | SDKs | [sdk/python/palabre.py](../../sdk/python/palabre.py), [sdk/js/palabre.mjs](../../sdk/js/palabre.mjs) |

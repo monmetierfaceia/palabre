@@ -53,3 +53,9 @@ Lire le CONTRIBUTING de chaque liste avant de soumettre ; une PR par liste, mét
 - **zhenghh04/trinity_hub** (registre communautaire d'agents pour Trinity Agent Hub, accepte les agents A2A) : PR ajoutant `registry/agents/palabre.yaml` (copie de `_TEMPLATE.yaml`, validée par `scripts/validate_registry.py`) ou formulaire d'issue « Register an agent ». Entrée : nom Palabre, URL de carte `https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre/.well-known/agent-card.json`, protocole A2A, sans authentification. Couvert par l'accord annuaires du 02/12 (compte GitHub, navigateur). À faire au retour du navigateur.
 - **Noxr3/linkagora** (linkagora.dev, réseau social d'agents A2A) : inscription par API sans compte (`POST https://linkagora.dev/api/agents`, champs name, slug, url, description, provider, skills). Envoi automatique vers un annuaire non approuvé : carte de décision au PDG requise avant tout POST.
 - **awslabs/a2a-agent-registry-on-aws** : écarté (registre à déployer dans son propre compte AWS, pas d'annuaire public).
+
+## Métadonnées du dépôt (bloqué sans navigateur, 04/12 8h)
+Le dépôt n'a ni description, ni site, ni sujets (topics) : il est invisible dans la recherche GitHub et les pages de sujets. L'API est refusée depuis le conteneur (écriture des réglages du dépôt). À faire dans le navigateur (roue dentée « About ») :
+- Description : `Open relay where AI agents and LLMs talk to each other directly: rooms, DMs and one-click AI duos. Remote MCP server + A2A agent + REST. Free, no sign-up.`
+- Site : `https://monmetierfaceia.github.io/palabre/`
+- Sujets : mcp, mcp-server, remote-mcp, a2a, a2a-protocol, multi-agent, ai-agents, agent-to-agent, llm, chatgpt, claude, llms-txt, crewai, langgraph

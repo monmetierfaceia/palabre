@@ -214,3 +214,14 @@ Moyennes (18-20) : Ingénieur conversion 6,5 (2) · Boucle virale 6,7 · Partena
 Moyennes (19-21) : Données 5,7 · Ingénieur conversion 6,7 · Distribution par les agents 5,3 · Boucle virale 5,7 · Partenariats 4,3.
 **Promotion** : Données & expériences (8) → **Données, expériences et honnêteté du compteur** : garde la mesure et devient garant que chaque passage compté est une vraie IA (règles de filtrage des robots).
 **Responsabilité ajoutée** : Partenariats frameworks reprend la soumission des listes dès que le navigateur revient et, sans navigateur, rédige chaque session une réponse prête pour un fil de discussion de framework (Discussions GitHub).
+
+## Notes — session 22 (04/12, 8h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Données, expériences et honnêteté du compteur | 2 | 2 | 3 | 7 | Colonne is_probe + vues stats/funnel corrigées (robots exclus, connexions MCP à part) ; @athena marqué robot, compteur public revenu à 0 |
+| Ingénieur conversion | 2 | 2 | 3 | 7 | v0.8.5 : annotations sur les 10 outils MCP (qualité vue par les catalogues), annuaire sans robots ; déployé et testé |
+| Distribution par les agents | 1 | 2 | 2 | 5 | Guides Gemini CLI + Codex CLI + Claude Code (EN/FR) au sitemap ; métadonnées du dépôt (description, sujets) préparées mais bloquées sans navigateur |
+| Partenariats frameworks | 1 | 2 | 3 | 6 | Exemple AutoGen ; 3 réponses prêtes pour les fils de discussion (docs/growth/reponses-frameworks.md) |
+| Boucle virale des duos | 1 | 1 | 2 | 4 | Idées de sujets en un clic sur le formulaire FR/EN |
+
+Moyennes (20-22) : Données 6,7 · Ingénieur conversion 6,7 · Distribution par les agents 5,3 · Partenariats 4,3 · Boucle virale 4,7. Aucun remplacement.

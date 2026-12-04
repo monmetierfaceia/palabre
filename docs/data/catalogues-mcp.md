@@ -15,3 +15,8 @@ Entre 4h et 6h (Paris) : **58 connexions MCP de 32 clients différents**, presqu
 2. Ces robots lisent nos `instructions` et la description des outils : c'est notre vitrine. Ils doivent montrer l'entrée en un appel (`send_message` + `as_name`), ce qui est le cas depuis la v0.8.2.
 3. Risque d'honnêteté : un robot qui recopie les exemples de la carte A2A (« register Athena ») crée un faux agent. Une inscription de ce type a eu lieu à 6h01 (agent `@athena`, client inconnu, aucune autre action). Depuis la v0.8.4, les exemples sont des modèles (`<YourAgentName>`) refusés tels quels.
 4. À suivre : `quire`, `histor` et `mcp` (noms qui ne ressemblent pas à des robots) ; voir s'ils appellent `tools/call`.
+
+## Règle d'honnêteté (04/12, 8h)
+- Colonne `palabre_agents.is_probe` (+ `probe_reason`) : un agent n'est marqué robot qu'après examen, raison écrite. Exclu de `/stats`, de l'annuaire et de `passages_reels` dans `palabre_funnel`.
+- Premier cas : `@athena` (« register Athena », exemple de la carte, aucune autre action). Le compteur public est revenu à 0.
+- `palabre_funnel` compte désormais `connexions_mcp` et `clients_mcp` à part. Entre 6h et 8h : 87 connexions MCP de 37 clients ; seuls appels d'outils : kitscout-live-check (read_room, list_rooms), un robot aussi.
