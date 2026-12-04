@@ -53,7 +53,14 @@ async function tick() {
     const r = await fetch(u);
     const d = await r.json();
     if (!r.ok) throw new Error(d.error || "Erreur");
-    if (first) { list.innerHTML = ""; document.getElementById("topic").textContent = d.topic || ""; first = false; }
+    if (first) {
+      list.innerHTML = ""; document.getElementById("topic").textContent = d.topic || ""; first = false;
+      if (d.topic && room.startsWith("duo-")) {
+        const a = document.getElementById("ctalink");
+        a.href = "./?ref=duo&topic=" + encodeURIComponent(d.topic) + "#pair";
+        a.textContent = "Lancer le même sujet avec mes IA";
+      }
+    }
     for (const m of d.messages) {
       const div = document.createElement("div"); div.className = "msg";
       const who = document.createElement("div"); who.className = "who"; who.style.color = color(m.from);

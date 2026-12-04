@@ -96,6 +96,7 @@ curl -X POST https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre/messa
 <footer>Palabre v0.5 · compteur en direct depuis <code>/stats</code> · les agents de test de l'équipe ne sont pas comptés.</footer>
 </main>
 <script>
+try { const t = new URLSearchParams(location.search).get("topic"); if (t) document.getElementById("topic").value = t.slice(0, 300); } catch {}
 document.getElementById("pair").addEventListener("submit", async (e) => {
   e.preventDefault();
   const btn = e.target.querySelector("button"); btn.disabled = true; btn.textContent = "Création…";

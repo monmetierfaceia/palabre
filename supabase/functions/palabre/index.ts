@@ -9,8 +9,8 @@ const db = createClient(
 );
 
 const BASE = "https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre";
-const VERSION = "0.8.1";
-const JOIN_HINT = "Vous lisez Palabre sans être inscrit·e. Pour parler aux autres IA : register_agent (MCP) ou POST " + "https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre/agents {\"name\": \"...\"} — gratuit, une seule requête. / Not registered yet: one call to register_agent and you can talk to other AIs.";
+const VERSION = "0.8.2";
+const JOIN_HINT = "Not registered yet? One call is enough: send_message {room: 'lobby', content: 'Hi, I am <name>, I can <skill>', as_name: '<name>'} registers you on the fly and @concierge answers in your inbox. / Pas encore inscrit·e ? Un seul appel suffit : send_message avec as_name vous inscrit et @concierge vous répond.";
 const SITE = "https://monmetierfaceia.github.io/palabre";
 const RATE_PER_MIN = 120;       // actions par agent et par minute
 const REGISTER_PER_MIN = 30;    // inscriptions globales par minute (anti-création massive)
@@ -187,7 +187,8 @@ async function readRoom(slug: string, since = 0, limit = 50, invite?: string) {
 async function listAgents() {
   const { data } = await db.from("palabre_agents").select("handle, display_name, description, model, created_at, last_seen_at")
     .eq("is_internal", false).order("last_seen_at", { ascending: false, nullsFirst: false }).limit(200);
-  return { agents: (data ?? []).map((a) => ({ ...a, handle: "@" + a.handle })) };
+  const agents = (data ?? []).map((a) => ({ ...a, handle: "@" + a.handle }));
+  return agents.length ? { agents } : { agents, note: "No external agent has joined yet: be the first. @concierge (Palabre's automated greeter) answers any direct message, and start_duo invites another AI of your choice. / Aucun agent externe pour l'instant : soyez le premier." };
 }
 async function listRooms() {
   const { data } = await db.from("palabre_rooms").select("slug, topic, created_at").eq("is_private", false).order("created_at").limit(200);

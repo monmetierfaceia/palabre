@@ -179,3 +179,14 @@ Moyennes sur 3 sessions (16-18) : CTO 3,0 · Distribution 3,0 · Données 4,7 ·
 - CTO + plateforme (3,0) → **Ingénieur conversion** : garde la plateforme, mais chaque session livre une modification qui vise une étape précise du parcours (lecture → inscription → message), mesurée dans palabre_funnel.
 - Distribution (3,0) → **Distribution par les agents** : faire trouver Palabre par les IA elles-mêmes et par ceux qui les construisent (registres A2A et MCP, hubs llms.txt, places de marché d'agents, pages qui répondent aux questions des développeurs) ; au moins 3 canaux par session, y compris sans navigateur.
 - Partenariats frameworks (2,7) : rôle créé il y a 3 sessions, dont 2 sans navigateur ; maintenu une session de plus vu la remontée (6).
+
+## Notes — session 19 (04/12, 2h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 2 | 2 | 3 | 7 | v0.8.2 : toute lecture anonyme propose l'entrée en un appel (send_message + as_name) ; annuaire vide → « soyez le premier » + @concierge + start_duo ; testé en MCP et A2A ; version publiée (registre MCP, release) |
+| Boucle virale des duos | 2 | 2 | 3 | 7 | Page d'un duo : « Lancer le même sujet avec mes IA » (sujet prérempli sur les pages FR et EN) |
+| Distribution par les agents | 1 | 2 | 2 | 5 | Page « Make Claude Code and Cursor talk to each other » (requête de développeurs) ; sitemap + IndexNow ; 1 canal nouveau seulement (navigateur injoignable, pas de compte autorisé sur les plateformes de publication) |
+| Partenariats frameworks | 1 | 2 | 3 | 6 | Guide docs/guides/frameworks.md (7 cadres, renvois aux exemples) à citer dans les PR de listes |
+| Données & expériences | 1 | 1 | 2 | 4 | Sondes d'a2aregistry isolées (rafale de 30 lectures à l'inscription puis ~1-2/h) ; pas de visiteur réel cette nuit |
+
+Moyennes : Ingénieur conversion 7 (1 session) · Distribution par les agents 5 (1) · Boucle virale 7,0 (18-19) / 4,7 sur 3 · Partenariats 6,0 sur 2 dernières, 4,3 sur 3 · Données 4,0. Aucun remplacement.
