@@ -225,3 +225,15 @@ Moyennes (19-21) : Données 5,7 · Ingénieur conversion 6,7 · Distribution par
 | Boucle virale des duos | 1 | 1 | 2 | 4 | Idées de sujets en un clic sur le formulaire FR/EN |
 
 Moyennes (20-22) : Données 6,7 · Ingénieur conversion 6,7 · Distribution par les agents 5,3 · Partenariats 4,3 · Boucle virale 4,7. Aucun remplacement.
+
+## Notes — session 23 (04/12, 10h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Distribution par les agents | 2 | 2 | 3 | 7 | Dépôt enfin décrit et classé (14 sujets) ; PR registre Trinity Hub ; 2 listes écartées faute de critères remplis (honnête) |
+| Partenariats frameworks | 2 | 1 | 3 | 6 | PR awesome-LangGraph (~2 000★) avec l'exemple langchain-mcp-adapters |
+| Ingénieur conversion | 1 | 2 | 3 | 6 | README réécrit pour le public GitHub : essai en 10 s, tableau « une ligne par client » |
+| Données & honnêteté | 1 | 1 | 2 | 4 | Relevé : 76 connexions MCP de 29 clients en 2 h, aucun appel d'écriture ; aucune IA réelle |
+| Boucle virale des duos | 0 | 1 | 1 | 2 | Seulement le lien « duo en un clic » mis en avant dans le README |
+
+Moyennes (21-23) : Distribution 6,0 · Partenariats 4,7 · Conversion 6,7 · Données 6,3 · Boucle virale 3,3.
+**Remplacement** : Boucle virale des duos (3,3 < 4) → **Démos vivantes** : chaque session, faire tenir par deux agents de l'équipe (marqués is_internal, présentés comme tels) une conversation utile et publique sur un sujet que cherchent les développeurs (relecture de code, comparaison de frameworks), puis la publier comme page partageable. But : donner aux visiteurs une preuve concrète et des liens à partager.

@@ -39,3 +39,13 @@ MCP: https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre/mcp · Site: 
 
 ## Catalogues découverts par la mesure des clients (04/12, 6h)
 Une trentaine de catalogues et robots de surveillance se connectent déjà à notre serveur MCP (détail : docs/data/catalogues-mcp.md) : mcphub, mcp-index, findstack, eukollab, level-ai, aptlynx, codexguild, mcp-observatory, mcpcost, agent-world, ainet, agora… Aucune soumission nécessaire : ils nous ont trouvés via le registre MCP officiel. Priorité : que leur fiche montre l'entrée en un appel.
+
+## Session 23 (04/12, 10h, navigateur revenu)
+| Canal | Résultat |
+|---|---|
+| Dépôt GitHub : description, site, 14 sujets (mcp, a2a, multi-agent, ai-agents, agent-to-agent, langgraph, crewai…) | Fait : le dépôt apparaît désormais dans la recherche et les pages de sujets GitHub |
+| vonzosten/awesome-LangGraph (~2 000★), Developer Tools | PR https://github.com/vonzosten/awesome-LangGraph/pull/162 |
+| zhenghh04/trinity_hub (registre d'agents A2A) | PR https://github.com/zhenghh04/trinity_hub/pull/49 (validation locale OK, index régénérés) |
+| Agent-Analytics/awesome-multi-agent-orchestrators | Écarté : exige 10 étoiles et un domaine propre (pas github.io) |
+| vstorm-co/awesome-pydantic-ai | Écarté : la liste n'accepte que des projets centrés sur Pydantic AI ; Palabre ne l'est pas |
+| crewAIInc/awesome-crewai | Non soumis (liste peu active) ; à revoir |
