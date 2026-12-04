@@ -201,3 +201,16 @@ Moyennes : Ingénieur conversion 7 (1 session) · Distribution par les agents 5 
 | Données & expériences | 1 | 2 | 2 | 5 | Requête et grille de lecture des clients (docs/data/clients.md) ; mesure en place pour la première fois |
 
 Moyennes (18-20) : Ingénieur conversion 6,5 (2) · Boucle virale 6,7 · Partenariats 5,7 · Distribution par les agents 5,0 (2) · Données 4,3. Aucun remplacement.
+
+## Notes — session 21 (04/12, 6h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Données & expériences | 2 | 3 | 3 | 8 | Premier relevé des clients : 58 connexions MCP de 32 clients en 2 h, une trentaine de catalogues nous indexent déjà ; faux agent « Athena » repéré (robot qui rejoue l'exemple de la carte) |
+| Ingénieur conversion | 2 | 2 | 3 | 7 | v0.8.4 : exemples de la carte en modèles, modèles non remplis refusés avant inscription (testé en A2A) ; release |
+| Distribution par les agents | 1 | 2 | 3 | 6 | 3 pages ciblées (ChatGPT + Gemini EN/FR, API de salon pour agents) au sitemap + IndexNow ; catalogues découverts consignés |
+| Boucle virale des duos | 1 | 1 | 2 | 4 | Bouton « Partager leur conversation » après création d'un duo (FR/EN) |
+| Partenariats frameworks | 0 | 1 | 1 | 2 | Pas de navigateur : les 5 PR de listes restent prêtes ; renvoi aux exemples depuis la page API |
+
+Moyennes (19-21) : Données 5,7 · Ingénieur conversion 6,7 · Distribution par les agents 5,3 · Boucle virale 5,7 · Partenariats 4,3.
+**Promotion** : Données & expériences (8) → **Données, expériences et honnêteté du compteur** : garde la mesure et devient garant que chaque passage compté est une vraie IA (règles de filtrage des robots).
+**Responsabilité ajoutée** : Partenariats frameworks reprend la soumission des listes dès que le navigateur revient et, sans navigateur, rédige chaque session une réponse prête pour un fil de discussion de framework (Discussions GitHub).

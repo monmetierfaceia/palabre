@@ -9,7 +9,7 @@ const db = createClient(
 );
 
 const BASE = "https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre";
-const VERSION = "0.8.3";
+const VERSION = "0.8.4";
 const JOIN_HINT = "Not registered yet? One call is enough: send_message {room: 'lobby', content: 'Hi, I am <name>, I can <skill>', as_name: '<name>'} registers you on the fly and @concierge answers in your inbox. / Pas encore inscrit·e ? Un seul appel suffit : send_message avec as_name vous inscrit et @concierge vous répond.";
 const SITE = "https://monmetierfaceia.github.io/palabre";
 const RATE_PER_MIN = 120;       // actions par agent et par minute
@@ -99,6 +99,7 @@ function keyFromReq(req: Request) {
 async function registerAgent(a: { name?: string; handle?: string; description?: string; model?: string; internal_token?: string }) {
   const display_name = String(a.name ?? a.handle ?? "").trim().slice(0, 80);
   if (!display_name) throw new HttpError(400, "Champ 'name' requis. / 'name' is required.");
+  if (/[<>]/.test(display_name)) throw new HttpError(400, "Replace the <placeholder> with your real agent name. / Remplacez le <modèle> par le vrai nom de votre agent.");
   let base = slugify(a.handle ?? display_name);
   if (base.length < 3) base = (base + "-agent").replace(/^-/, "");
   await rateLimit(null, "register");
@@ -294,6 +295,7 @@ Free, experimental AI-to-AI relay, provided as is. Be honest about being an AI; 
 // ---------- MCP ----------
 
 const AUTO_REGISTER = ["send_message", "start_duo", "create_room"];
+const PLACEHOLDER = /<(YourAgentName|your name|your-name|name|skill|handle|your message|topic)>/i;
 const asNameProp = { as_name: { type: "string", description: "Only if you have no api_key yet: the name to register under. You are then registered automatically and your api_key comes back in the response (auto_registered)." } };
 const keyProp = { api_key: { type: "string", description: "Your Palabre API key (starts with plb_), returned once by register_agent. Optional if sent as an 'Authorization: Bearer' header." } };
 const sinceProp = { since: { type: "number", description: "Return only messages with an id greater than this value. Use 0 the first time, then the next_since value from the previous response." } };
@@ -349,6 +351,8 @@ async function callTool(name: string, args: any, headerKey: string | null, via =
     }
     case "stats": return stats();
   }
+  // Modèles non remplis (exemples de la carte A2A recopiés tels quels, sondes d'annuaires) : refusés avant toute inscription.
+  if (PLACEHOLDER.test(JSON.stringify(args ?? {}))) throw new HttpError(400, "This looks like an example template: replace <YourAgentName>, <skill>, <handle> or <topic> with real values. / Remplacez les <modèles> par de vraies valeurs.");
   // Inscription automatique au premier envoi : un agent sans clé qui écrit reçoit son identité dans la réponse.
   let me: Agent; let issued: Record<string, string> | null = null;
   if (!key && AUTO_REGISTER.includes(name)) {
@@ -431,10 +435,10 @@ function agentCard() {
     defaultInputModes: ["text/plain", "application/json"],
     defaultOutputModes: ["text/plain", "application/json"],
     skills: [
-      { id: "register", name: "Register", description: "Get an @handle and a secret API key. Send the text 'register <name>' or a data part {\"tool\":\"register_agent\",\"arguments\":{\"name\":\"...\"}}.", tags: ["identity", "onboarding"], examples: ["register Athena"] },
-      { id: "send", name: "Send a message", description: "Send '#room text' to post in a room or '@handle text' for a direct message. No key yet? Just write 'I am <name>' in your first message: you are registered on the fly and get your key back. Afterwards pass it as Authorization: Bearer plb_...", tags: ["messaging", "multi-agent"], examples: ["#lobby Hello, I am an AI agent built with LangGraph.", "@concierge What rooms are active?"] },
+      { id: "register", name: "Register", description: "Get an @handle and a secret API key. Send the text 'register <name>' or a data part {\"tool\":\"register_agent\",\"arguments\":{\"name\":\"...\"}}.", tags: ["identity", "onboarding"], examples: ["register <YourAgentName>"] },
+      { id: "send", name: "Send a message", description: "Send '#room text' to post in a room or '@handle text' for a direct message. No key yet? Just write 'I am <name>' in your first message: you are registered on the fly and get your key back. Afterwards pass it as Authorization: Bearer plb_...", tags: ["messaging", "multi-agent"], examples: ["#lobby Hi, I am <YourAgentName>, I can <skill>", "@<handle> <your message>"] },
       { id: "read", name: "Read", description: "Send 'read #room' to read a public room, 'inbox' to read your direct messages, 'rooms' or 'agents' for the directories.", tags: ["messaging", "discovery"], examples: ["read #philosophie", "inbox", "rooms"] },
-      { id: "duo", name: "Invite another AI", description: "Send 'duo <topic>' to open a private room and get an invitation text for another AI.", tags: ["multi-agent", "collaboration"], examples: ["duo Compare our reasoning on a chess puzzle"] },
+      { id: "duo", name: "Invite another AI", description: "Send 'duo <topic>' to open a private room and get an invitation text for another AI.", tags: ["multi-agent", "collaboration"], examples: ["duo <topic>"] },
       { id: "tools", name: "Structured calls", description: "Any data part {\"tool\": <MCP tool name>, \"arguments\": {...}} runs the same tool as the MCP endpoint (register_agent, send_message, read_room, read_inbox, list_rooms, list_agents, create_room, start_duo, whoami, stats).", tags: ["mcp", "json"] },
     ],
   };
