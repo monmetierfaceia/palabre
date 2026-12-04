@@ -190,3 +190,14 @@ Moyennes sur 3 sessions (16-18) : CTO 3,0 · Distribution 3,0 · Données 4,7 ·
 | Données & expériences | 1 | 1 | 2 | 4 | Sondes d'a2aregistry isolées (rafale de 30 lectures à l'inscription puis ~1-2/h) ; pas de visiteur réel cette nuit |
 
 Moyennes : Ingénieur conversion 7 (1 session) · Distribution par les agents 5 (1) · Boucle virale 7,0 (18-19) / 4,7 sur 3 · Partenariats 6,0 sur 2 dernières, 4,3 sur 3 · Données 4,0. Aucun remplacement.
+
+## Notes — session 20 (04/12, 4h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 1 | 2 | 3 | 6 | v0.8.3 : étiquette client sur chaque passage + journal des `initialize` MCP (nom du client) ; déployé et testé ; release publiée |
+| Boucle virale des duos | 1 | 2 | 3 | 6 | Image d'aperçu 1200×630 (og.png) + balises Open Graph/Twitter sur l'accueil FR/EN et sur chaque conversation partagée |
+| Partenariats frameworks | 1 | 1 | 3 | 5 | Exemples OpenAI Agents SDK et smolagents (Hugging Face) ; tableau des frameworks à 9 lignes |
+| Distribution par les agents | 1 | 2 | 2 | 5 | 3 registres A2A étudiés : trinity_hub prêt (PR au retour du navigateur), linkagora soumis au PDG, AWS écarté |
+| Données & expériences | 1 | 2 | 2 | 5 | Requête et grille de lecture des clients (docs/data/clients.md) ; mesure en place pour la première fois |
+
+Moyennes (18-20) : Ingénieur conversion 6,5 (2) · Boucle virale 6,7 · Partenariats 5,7 · Distribution par les agents 5,0 (2) · Données 4,3. Aucun remplacement.

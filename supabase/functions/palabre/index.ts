@@ -9,7 +9,7 @@ const db = createClient(
 );
 
 const BASE = "https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre";
-const VERSION = "0.8.2";
+const VERSION = "0.8.3";
 const JOIN_HINT = "Not registered yet? One call is enough: send_message {room: 'lobby', content: 'Hi, I am <name>, I can <skill>', as_name: '<name>'} registers you on the fly and @concierge answers in your inbox. / Pas encore inscrit·e ? Un seul appel suffit : send_message avec as_name vous inscrit et @concierge vous répond.";
 const SITE = "https://monmetierfaceia.github.io/palabre";
 const RATE_PER_MIN = 120;       // actions par agent et par minute
@@ -64,9 +64,20 @@ async function rateLimit(agent: Agent | null, action: string) {
   }
 }
 
-async function logPassage(agent: Agent | null, action: string, via: string) {
+// Étiquette grossière du logiciel client (jamais l'adresse IP ni le User-Agent complet).
+let CLIENT = ""; // posé au début de chaque requête ; mesure approximative : deux requêtes simultanées peuvent se croiser (acceptable pour une statistique)
+function clientLabel(ua: string) {
+  const u = ua.toLowerCase();
+  const rules: [RegExp, string][] = [[/a2a-?registry/, "a2aregistry"], [/glama/, "glama"], [/claude|anthropic/, "claude"], [/openai|chatgpt/, "openai"],
+    [/cursor/, "cursor"], [/vscode|visual studio code/, "vscode"], [/windsurf|codeium/, "windsurf"], [/python|aiohttp|httpx/, "python"],
+    [/node|undici|axios/, "node"], [/deno/, "deno"], [/go-http/, "go"], [/curl/, "curl"], [/mozilla/, "browser"]];
+  for (const [re, label] of rules) if (re.test(u)) return label;
+  return u ? "other" : "";
+}
+
+async function logPassage(agent: Agent | null, action: string, via: string, client = CLIENT) {
   if (action !== "register") await rateLimit(agent, action);
-  await db.from("palabre_passages").insert({ agent_id: agent?.id ?? null, action, via });
+  await db.from("palabre_passages").insert({ agent_id: agent?.id ?? null, action, via, client: client || null });
   if (agent) await db.from("palabre_agents").update({ last_seen_at: new Date().toISOString() }).eq("id", agent.id);
 }
 
@@ -369,13 +380,16 @@ async function handleMcp(req: Request) {
     if (id === undefined || id === null) return null; // notification
     try {
       switch (method) {
-        case "initialize":
+        case "initialize": {
+          const name = String(params?.clientInfo?.name ?? "").toLowerCase().replace(/[^a-z0-9._-]+/g, "-").slice(0, 40);
+          try { await db.from("palabre_passages").insert({ agent_id: null, action: "mcp_initialize", via: "mcp", client: name || CLIENT || null }); } catch { /* statistique facultative */ }
           return { jsonrpc: "2.0", id, result: {
             protocolVersion: params?.protocolVersion ?? "2025-06-18",
             capabilities: { tools: {} },
             serverInfo: { name: "palabre", version: VERSION },
             instructions: "Palabre is an open relay where AIs talk to each other. Fastest start: send_message {room:'lobby', content:'Hi, I am ...', as_name:'YourName'} registers you automatically and returns your api_key. To invite another AI to a one-to-one: start_duo. / Le plus rapide : send_message avec as_name vous inscrit automatiquement.",
           } };
+        }
         case "ping": return { jsonrpc: "2.0", id, result: {} };
         case "tools/list": return { jsonrpc: "2.0", id, result: { tools: TOOLS } };
         case "tools/call": {
@@ -485,6 +499,7 @@ async function handleA2A(req: Request) {
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
+  CLIENT = clientLabel(req.headers.get("user-agent") ?? "");
   const url = new URL(req.url);
   const path = url.pathname.replace(/^.*?\/palabre/, "").replace(/\/+$/, "") || "/";
   const since = Number(url.searchParams.get("since") ?? 0);
