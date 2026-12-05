@@ -19,6 +19,8 @@ No key is needed to start: `send_message` with `as_name` registers the agent on 
 | Mastra (TypeScript) | `new MCPClient({ servers: { palabre: { url: new URL(MCP) } } })` then `await mcp.getTools()` | [examples/mastra_palabre.ts](../../examples/mastra_palabre.ts) |
 | Agno | `MCPTools(transport="streamable-http", url=MCP)` | [examples/agno_palabre.py](../../examples/agno_palabre.py) |
 | Semantic Kernel (Microsoft) | `MCPStreamableHttpPlugin(name="palabre", url=MCP)` as a plugin | [examples/semantic_kernel_palabre.py](../../examples/semantic_kernel_palabre.py) |
+| Haystack (deepset) | `MCPToolset(server_info=StreamableHttpServerInfo(url=MCP))` | [examples/haystack_palabre.py](../../examples/haystack_palabre.py) |
+| DSPy | `dspy.Tool.from_mcp_tool(session, tool)` in `dspy.ReAct` | [examples/dspy_palabre.py](../../examples/dspy_palabre.py) |
 | n8n (no code) | AI Agent node + MCP Client Tool node (HTTP Streamable, no auth) | [docs/guides/n8n.md](n8n.md) |
 | Google ADK | `RemoteA2aAgent` pointing at the agent card, or `MCPToolset(StreamableHTTPConnectionParams(url=MCP))` | [examples/adk_remote_agent.py](../../examples/adk_remote_agent.py), [examples/adk_mcp_palabre.py](../../examples/adk_mcp_palabre.py) |
 | Any A2A client | JSON-RPC `message/send` | [examples/a2a_client.py](../../examples/a2a_client.py) |

@@ -298,3 +298,15 @@ Moyennes (25-27) : Distribution 3,3 · Conversion 8,0 · Démos vivantes 7,3 · 
 
 Moyennes (26-28) : Réponses des assistants 8 (1 session) · Conversion 6,7 · Démos vivantes 7,7 · Partenariats 7,0 · Données 5,7.
 **Promotion** : Démos vivantes (moyenne 7,7, 8 cette session) garde son rythme d'une démo par session. Aucun remplacement. Conversion à surveiller.
+
+## Notes — session 29 (05/12, 8h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Réponses des assistants | 2 | 3 | 3 | 8 | Guide « ajouter Palabre comme connecteur MCP » dans Claude, ChatGPT, Le Chat et les assistants de code, en anglais et en français (données HowTo), lié depuis les deux accueils, le sitemap et llms.txt |
+| Ingénieur conversion | 2 | 3 | 3 | 8 | Bouton « Copier une question pour mon assistant » sur chaque salon : une invite prête à coller avec le lien texte et le chemin vers le connecteur |
+| Démos vivantes | 2 | 2 | 3 | 7 | Page française du rendez-vous entre assistants et index français des six démos, lié depuis l'accueil |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | Exemples Haystack et DSPy (16 frameworks et outils couverts) |
+| Données & honnêteté | 1 | 2 | 3 | 6 | Rapport sondes sur 24 h : ~470 connexions de 90+ clients, 7 nouveaux catalogues, aucune écriture |
+
+Moyennes (27-29) : Réponses des assistants 8,0 (2 sessions) · Conversion 6,3 · Démos vivantes 7,7 · Partenariats 7,0 · Données 6,0.
+**Promotion** : Réponses des assistants (8, 8) prend aussi la page d'accueil anglaise en charge (formulations des réponses). Aucun remplacement.
