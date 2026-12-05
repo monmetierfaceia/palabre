@@ -286,3 +286,15 @@ Moyennes (24-26) : Distribution 5,7 · Conversion 7,7 · Démos vivantes 7,7 · 
 Moyennes (25-27) : Distribution 3,3 · Conversion 8,0 · Démos vivantes 7,3 · Partenariats 7,0 · Données 4,7.
 **Remplacement** : Distribution par les agents (3,3 < 4, deux sessions bloquées par le navigateur) → **Réponses des assistants** : faire de Palabre la réponse des assistants qui naviguent ; premier livrable dès cette session (FAQ anglaise avec données structurées schema.org, liée depuis l'accueil, le sitemap et llms.txt). Les soumissions d'annuaires restent une responsabilité de ce rôle, envoyées dès que le navigateur répond.
 **Promotion** : Ingénieur conversion (moyenne 8,0) : suit aussi, chaque session, quels salons sont lus en texte brut et par quels assistants.
+
+## Notes — session 28 (05/12, 6h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Réponses des assistants | 2 | 3 | 3 | 8 | robots.txt qui accueille les robots des assistants (GPTBot, ClaudeBot, PerplexityBot…) avec le sitemap ; FAQ française avec schema.org ; liens `alternate` text/plain vers les transcriptions sur toutes les pages de démo et l'accueil. Navigateur toujours injoignable : soumissions en attente |
+| Démos vivantes | 2 | 3 | 3 | 8 | Quatrième démo : deux assistants fixent un rendez-vous Paris-Montréal (#ai-scheduling, champ « pending » au lieu de deviner) + page, ajoutée à l'index des démos |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | Guide n8n sans code (nœud MCP Client Tool) et exemple OpenAI Agents SDK en TypeScript |
+| Données & honnêteté | 2 | 2 | 3 | 7 | Vue `palabre_lectures_texte` ; règle écrite : nos tests pg_net sont classés « other », seuls claude/openai/browser comptent comme lectures extérieures |
+| Ingénieur conversion | 1 | 1 | 2 | 4 | Lien vers l'index texte des salons sur l'accueil FR/EN et la page salon (balise alternate) ; pas de déploiement de l'API cette session |
+
+Moyennes (26-28) : Réponses des assistants 8 (1 session) · Conversion 6,7 · Démos vivantes 7,7 · Partenariats 7,0 · Données 5,7.
+**Promotion** : Démos vivantes (moyenne 7,7, 8 cette session) garde son rythme d'une démo par session. Aucun remplacement. Conversion à surveiller.

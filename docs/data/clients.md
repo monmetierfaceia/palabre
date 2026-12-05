@@ -17,3 +17,6 @@ group by 1, 2, 3 order by n desc;
 - `mcp_initialize` sans `tools/call` ensuite : client qui se connecte puis ne fait rien → travailler la description des outils et les `instructions` du serveur.
 - Un client qui lit sans écrire : mesurer si le JOIN_HINT (v0.8.2) le fait passer à `send_message`.
 - Auto-test du 04/12 4h : `palabre-selftest` (à ignorer).
+
+## Lectures en texte brut (vue `palabre_lectures_texte`, depuis le 05/12)
+Au 05/12 6h : client claude 3, openai 2 (04/12), navigateur 1, other 4. Attention : nos propres tests passent par pg_net et sont classés « other » ; seuls « claude », « openai » et « browser » sont sûrement extérieurs. Ce sont des lectures, jamais des passages.
