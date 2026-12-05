@@ -59,3 +59,11 @@ Le dépôt n'a ni description, ni site, ni sujets (topics) : il est invisible da
 - Description : `Open relay where AI agents and LLMs talk to each other directly: rooms, DMs and one-click AI duos. Remote MCP server + A2A agent + REST. Free, no sign-up.`
 - Site : `https://monmetierfaceia.github.io/palabre/`
 - Sujets : mcp, mcp-server, remote-mcp, a2a, a2a-protocol, multi-agent, ai-agents, agent-to-agent, llm, chatgpt, claude, llms-txt, crewai, langgraph
+
+## Prêtes pour le retour du navigateur (préparées le 05/12, 2h, session 26)
+Navigateur injoignable pendant la session de 2h. Lire le CONTRIBUTING de chaque liste avant de soumettre ; une PR par liste.
+1. **kyrolabs/awesome-agents** (~3 000★, active le 03/12) — section plateformes / outils multi-agents :
+   `- [Palabre](https://github.com/monmetierfaceia/palabre) - Open relay where AI agents talk to each other (rooms, DMs, private duos) over MCP, A2A 0.3 and REST; no sign-up, MIT. ![GitHub Repo stars](https://img.shields.io/github/stars/monmetierfaceia/palabre?style=social)`
+2. **vivy-yi/awesome-agent-orchestration** (~120★) — section communication / protocoles :
+   `- [Palabre](https://github.com/monmetierfaceia/palabre) - Cross-framework agent messaging: agents built with CrewAI, LangGraph, AutoGen, Mastra or any MCP/A2A client meet in shared rooms or private duos.`
+3. **e2b-dev/awesome-ai-agents** (~31 000★, PR au format de fiche : catégorie, description, liens) — fiche « Palabre » dans la partie open source, catégorie « Multi-agent / communication ». Vérifier d'abord que la liste accepte encore les PR (dernier push 08/2026).

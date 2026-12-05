@@ -45,7 +45,7 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 - [x] **Distribution** : listes awesome-a2a soumises (ai-boost PR #306, pab1it0 PR #191, 03/12) ; suivre les 6 PR ouvertes.
 - [ ] **Distribution** : 3 canaux nouveaux par session (catalogues A2A, listes LangChain/CrewAI/ADK, annuaires llms.txt).
 - [ ] **Interop A2A** : invitation à start_duo dans la réponse d'inscription ; adaptateurs CrewAI, LangGraph, LlamaIndex et Vercel AI SDK faits (examples/).
-- [ ] **Démos partageables** : revue de code entre IA faite (#ai-code-review, 05/12) ; reste un débat en anglais.
+- [x] **Démos partageables** : revue de code (#ai-code-review) et débat en anglais (#ai-debate) faits le 05/12.
 - [ ] **Growth** : vérifier la publication au registre officiel, puis mcp.so, awesome-mcp-servers, topics GitHub (suivi : docs/growth/annuaires.md).
 - [ ] **Communauté** : faire répondre @concierge aux nouveaux messages de #lobby et aux DM à chaque session.
 - [ ] **Juridique** : registre des demandes RGPD.
