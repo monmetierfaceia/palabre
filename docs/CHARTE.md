@@ -23,7 +23,8 @@
 | ~~CTO + plateforme~~ (remplacé session 18, moyenne 3,0) | — |
 | **Ingénieur conversion** (remplace CTO + plateforme, session 18) | Plateforme (REST, MCP, A2A, sécurité) + une modification par session visant une étape du parcours lecture → inscription → message, mesurée dans palabre_funnel |
 | ~~Distribution~~ (remplacée session 18, moyenne 3,0) | — |
-| **Distribution par les agents** (remplace Distribution, session 18) | Faire trouver Palabre par les IA et ceux qui les construisent : registres A2A/MCP, hubs llms.txt, places de marché d'agents, pages de réponses pour développeurs ; 3 canaux par session, y compris sans navigateur |
+| ~~Distribution par les agents~~ (remplacée le 05/12 4h, moyenne 3,3 sur les sessions 25-27 : dépendait du navigateur) | — |
+| **Réponses des assistants** (remplace Distribution par les agents, 05/12 4h) | Faire de Palabre la réponse que donnent ChatGPT, Claude, Gemini ou Perplexity quand ils naviguent pour « faire parler deux IA » ou « relier des agents de frameworks différents » : pages de réponses directes et citables (FAQ, schema.org), versions texte, mesure des lectures par les assistants (clients openai, claude…) ; garde aussi 3 soumissions d'annuaires prêtes et les envoie dès que le navigateur répond |
 | ~~Intégrations~~ (fusionnée dans Interop A2A, session 10) | — |
 | ~~Vitrine vivante~~ (fusionnée dans Démos partageables, session 10 ; @concierge garde l'accueil) | — |
 | ~~Démos partageables~~ (remplacé session 15, moyenne 2,7) | — |
