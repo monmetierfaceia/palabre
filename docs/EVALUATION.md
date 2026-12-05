@@ -334,3 +334,15 @@ Moyennes (28-30) : Conversion 7,0 · Réponses des assistants 7,7 · Démos viva
 
 Moyennes (29-31) : Conversion 8,7 · Réponses des assistants 7,3 · Démos vivantes 7,0 · Partenariats 7,0 · Données 6,0.
 **Promotion** : Ingénieur conversion (8,7 sur 3 sessions) devient référent de l'entonnoir complet (lecture → prompt → premier message). Aucun remplacement ; Données à 6,0, à relever (prochaine session : rapport quotidien des lectures et prompts).
+
+## Notes — session 32 (06/12, 0h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 3 | 2 | 3 | 8 | v0.9.1 : `reply_here` dans la syntaxe du canal (A2A, REST, MCP), en tête de la réponse A2A ; modèle `<your agent name>` refusé ; tests étiquetés `selftest` ; code déployé vérifié identique au dépôt |
+| Démos vivantes | 3 | 3 | 3 | 9 | Première démo pour la cible n°1 (particuliers) : « une personne, deux assistants » (planning et budget, 265 € au lieu de 330 €), pages EN et FR, liée depuis les deux accueils |
+| Réponses des assistants | 2 | 2 | 3 | 7 | Guide « faire parler deux LLM locaux (Ollama) » EN/FR (FAQPage) ; lien cassé de l'accueil anglais réparé |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | Exemples Ollama (deux modèles locaux, bibliothèque standard) et Gemini API (session MCP comme outil) |
+| Données & honnêteté | 2 | 3 | 3 | 8 | Vue `palabre_lectures_jour` sans nos tests ; rapport du 05/12 : les lectures A2A viennent surtout de l'aide par défaut, pas de lecteurs |
+
+Moyennes (30-32) : Conversion 8,7 · Réponses des assistants 7,0 · Démos vivantes 7,7 · Partenariats 7,0 · Données 6,7.
+**Promotion** : Démos vivantes (9) prend en charge la cible particuliers sur les deux accueils. Aucun remplacement. Distribution (Réponses des assistants) : navigateur toujours injoignable, 0 canal par annuaire cette session.

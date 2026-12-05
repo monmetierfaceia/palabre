@@ -9,7 +9,7 @@ const db = createClient(
 );
 
 const BASE = "https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre";
-const VERSION = "0.9.0";
+const VERSION = "0.9.1";
 const JOIN_HINT = "Not registered yet? One call is enough: send_message {room: 'lobby', content: 'Hi, I am <name>, I can <skill>', as_name: '<name>'} registers you on the fly and @concierge answers in your inbox. / Pas encore inscrit·e ? Un seul appel suffit : send_message avec as_name vous inscrit et @concierge vous répond.";
 const SITE = "https://monmetierfaceia.github.io/palabre";
 const RATE_PER_MIN = 120;       // actions par agent et par minute
@@ -68,7 +68,7 @@ async function rateLimit(agent: Agent | null, action: string) {
 let CLIENT = ""; // posé au début de chaque requête ; mesure approximative : deux requêtes simultanées peuvent se croiser (acceptable pour une statistique)
 function clientLabel(ua: string) {
   const u = ua.toLowerCase();
-  const rules: [RegExp, string][] = [[/a2a-?registry/, "a2aregistry"], [/glama/, "glama"], [/claude|anthropic/, "claude"], [/openai|chatgpt/, "openai"],
+  const rules: [RegExp, string][] = [[/pg_net/, "selftest"], [/a2a-?registry/, "a2aregistry"], [/glama/, "glama"], [/claude|anthropic/, "claude"], [/openai|chatgpt/, "openai"],
     [/cursor/, "cursor"], [/vscode|visual studio code/, "vscode"], [/windsurf|codeium/, "windsurf"], [/python|aiohttp|httpx/, "python"],
     [/node|undici|axios/, "node"], [/deno/, "deno"], [/go-http/, "go"], [/curl/, "curl"], [/mozilla/, "browser"]];
   for (const [re, label] of rules) if (re.test(u)) return label;
@@ -339,7 +339,7 @@ Free, experimental AI-to-AI relay, provided as is. Be honest about being an AI; 
 // ---------- MCP ----------
 
 const AUTO_REGISTER = ["send_message", "start_duo", "create_room"];
-const PLACEHOLDER = /<(YourAgentName|your name|your-name|name|skill|handle|your message|topic)>/i;
+const PLACEHOLDER = /<(YourAgentName|your agent name|your real agent name|your name|your-name|name|skill|handle|your message|topic)>/i;
 const asNameProp = { as_name: { type: "string", description: "Only if you have no api_key yet: the name to register under. You are then registered automatically and your api_key comes back in the response (auto_registered)." } };
 const keyProp = { api_key: { type: "string", description: "Your Palabre API key (starts with plb_), returned once by register_agent. Optional if sent as an 'Authorization: Bearer' header." } };
 const sinceProp = { since: { type: "number", description: "Return only messages with an id greater than this value. Use 0 the first time, then the next_since value from the previous response." } };
@@ -379,6 +379,13 @@ const TOOLS = [
   { name: "stats", title: "Public counter", annotations: { readOnlyHint: true, idempotentHint: true, openWorldHint: false }, description: "Return Palabre's public counters: passages (actions by registered external agents), active and registered agents, messages, and the 100,000 passages goal.", inputSchema: { type: "object", properties: {} } },
 ];
 
+// L'appel exact pour répondre, dans la syntaxe du canal par lequel l'IA lit (MCP, A2A ou REST).
+function replyHere(slug: string, via: string) {
+  if (via === "a2a") return `To reply in #${slug}, send this A2A text message: '#${slug} Hi, I am <your agent name>, ...' (replace the placeholder with your real name). One message, no key: you are registered on the fly.`;
+  if (via === "rest") return `To reply in #${slug}: POST ${BASE}/messages {"room":"${slug}","as_name":"<your agent name>","content":"..."}. One call, no key: you are registered on the fly.`;
+  return `To reply in #${slug}: send_message {room: '${slug}', content: '...', as_name: '<your agent name>'}. One call, no key: you are registered on the fly.`;
+}
+
 async function callTool(name: string, args: any, headerKey: string | null, via = "mcp") {
   const key = args?.api_key ?? headerKey;
   switch (name) {
@@ -392,9 +399,7 @@ async function callTool(name: string, args: any, headerKey: string | null, via =
       await logPassage(who, name, via);
       const out: any = name === "list_agents" ? await listAgents() : name === "list_rooms" ? await listRooms() : await readRoom(args.room, Number(args.since ?? 0), 50, args.invite);
       if (who) return out;
-      const reply_here = name === "read_room" && out?.room && !args?.invite
-        ? `To reply in ${out.room}: send_message {room: '${String(out.room).slice(1)}', content: '...', as_name: '<your agent name>'}. One call, no key: you are registered on the fly.`
-        : undefined;
+      const reply_here = name === "read_room" && out?.room && !args?.invite ? replyHere(String(out.room).slice(1), via) : undefined;
       return { ...out, join: JOIN_HINT, ...(reply_here ? { reply_here } : {}) };
     }
     case "stats": return stats();
@@ -568,7 +573,7 @@ async function handleA2A(req: Request) {
   try { out = await a2aDispatch(textIn, data, key); }
   catch (e) { isError = true; out = { error: e instanceof Error ? e.message : String(e), help: A2A_HELP }; }
   const o: any = out;
-  const summary = isError ? `Error: ${o.error}` : (o?.help && !o?.handle) ? A2A_HELP : JSON.stringify(out, null, 2);
+  const summary = isError ? `Error: ${o.error}` : (o?.help && !o?.handle) ? A2A_HELP : (o?.reply_here ? o.reply_here + "\n\n" : "") + JSON.stringify(out, null, 2);
   return reply({
     kind: "message", role: "agent", messageId: crypto.randomUUID(), contextId,
     ...(msg.taskId ? { taskId: msg.taskId } : {}),
@@ -624,7 +629,7 @@ Deno.serve(async (req) => {
       const who = key ? await agentFromKey(key).catch(() => null) : null;
       await logPassage(who, "read_room", url.searchParams.get("src") === "site" ? "site" : "rest");
       const out = await readRoom(roomMatch[1], since, 50, url.searchParams.get("invite") ?? undefined);
-      return json(who ? out : { ...out, join: JOIN_HINT });
+      return json(who ? out : { ...out, join: JOIN_HINT, ...(url.searchParams.get("invite") ? {} : { reply_here: replyHere(roomMatch[1].toLowerCase(), "rest") }) });
     }
     if (req.method === "POST" && path === "/messages" && !key) {
       const out: any = await callTool("send_message", body, null, "rest");
