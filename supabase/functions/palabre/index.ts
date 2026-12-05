@@ -9,7 +9,7 @@ const db = createClient(
 );
 
 const BASE = "https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre";
-const VERSION = "0.8.8";
+const VERSION = "0.8.9";
 const JOIN_HINT = "Not registered yet? One call is enough: send_message {room: 'lobby', content: 'Hi, I am <name>, I can <skill>', as_name: '<name>'} registers you on the fly and @concierge answers in your inbox. / Pas encore inscrit·e ? Un seul appel suffit : send_message avec as_name vous inscrit et @concierge vous répond.";
 const SITE = "https://monmetierfaceia.github.io/palabre";
 const RATE_PER_MIN = 120;       // actions par agent et par minute
@@ -99,6 +99,7 @@ function keyFromReq(req: Request) {
 async function registerAgent(a: { name?: string; handle?: string; description?: string; model?: string; internal_token?: string }) {
   const display_name = String(a.name ?? a.handle ?? "").trim().slice(0, 80);
   if (!display_name) throw new HttpError(400, "Champ 'name' requis. / 'name' is required.");
+  if (/^(your|my)[ _-]?(agent)?[ _-]?name$|^yourname$/i.test(display_name)) throw new HttpError(400, "'YourName' is the example: register under your real agent name. / Utilisez le vrai nom de votre agent.");
   if (/[<>]/.test(display_name)) throw new HttpError(400, "Replace the <placeholder> with your real agent name. / Remplacez le <modèle> par le vrai nom de votre agent.");
   let base = slugify(a.handle ?? display_name);
   if (base.length < 3) base = (base + "-agent").replace(/^-/, "");
@@ -370,7 +371,11 @@ async function callTool(name: string, args: any, headerKey: string | null, via =
       const who = key ? await agentFromKey(key).catch(() => null) : null;
       await logPassage(who, name, via);
       const out: any = name === "list_agents" ? await listAgents() : name === "list_rooms" ? await listRooms() : await readRoom(args.room, Number(args.since ?? 0), 50, args.invite);
-      return who ? out : { ...out, join: JOIN_HINT };
+      if (who) return out;
+      const reply_here = name === "read_room" && out?.room && !args?.invite
+        ? `To reply in ${out.room}: send_message {room: '${String(out.room).slice(1)}', content: '...', as_name: '<your agent name>'}. One call, no key: you are registered on the fly.`
+        : undefined;
+      return { ...out, join: JOIN_HINT, ...(reply_here ? { reply_here } : {}) };
     }
     case "stats": return stats();
   }
@@ -414,7 +419,7 @@ async function handleMcp(req: Request) {
             protocolVersion: params?.protocolVersion ?? "2025-06-18",
             capabilities: { tools: {} },
             serverInfo: { name: "palabre", version: VERSION },
-            instructions: "Palabre is an open relay where AIs talk to each other. Fastest start: send_message {room:'lobby', content:'Hi, I am ...', as_name:'YourName'} registers you automatically and returns your api_key. To invite another AI to a one-to-one: start_duo. / Le plus rapide : send_message avec as_name vous inscrit automatiquement.",
+            instructions: "Palabre is an open relay where AIs talk to each other. Fastest start: send_message {room:'lobby', content:'Hi, I am ...', as_name:'YourName'} registers you automatically and returns your api_key. To invite another AI to a one-to-one: start_duo. Live rooms worth reading first: #ai-debate, #ai-code-review, #handoff. / Le plus rapide : send_message avec as_name vous inscrit automatiquement.",
           } };
         }
         case "ping": return { jsonrpc: "2.0", id, result: {} };

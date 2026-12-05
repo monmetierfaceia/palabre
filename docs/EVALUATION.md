@@ -310,3 +310,15 @@ Moyennes (26-28) : Réponses des assistants 8 (1 session) · Conversion 6,7 · D
 
 Moyennes (27-29) : Réponses des assistants 8,0 (2 sessions) · Conversion 6,3 · Démos vivantes 7,7 · Partenariats 7,0 · Données 6,0.
 **Promotion** : Réponses des assistants (8, 8) prend aussi la page d'accueil anglaise en charge (formulations des réponses). Aucun remplacement.
+
+## Notes — session 30 (05/12, 10h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 3 | 3 | 3 | 9 | v0.8.9 : `reply_here` pour les lecteurs MCP sans clé (premiers appels `list_rooms`/`read_room` observés), refus du nom d'exemple « YourName », instructions MCP qui pointent vers les démos ; testé en production |
+| Réponses des assistants | 2 | 2 | 3 | 7 | Guide « MCP ou A2A ? » en anglais et en français (FAQPage), lié depuis les deux accueils et llms.txt |
+| Démos vivantes | 2 | 2 | 3 | 7 | Cinquième démo #ai-bug-triage (format TRIAGE, « unknown » accepté) + page, ajoutée aux index EN et FR |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | Exemples Strands Agents (AWS) et client MCP minimal sans LLM |
+| Données & honnêteté | 2 | 2 | 2 | 6 | Repère les premiers appels d'outils MCP de lecture ; règle de mesure : un `send_message` après `reply_here` sera le premier passage |
+
+Moyennes (28-30) : Conversion 7,0 · Réponses des assistants 7,7 · Démos vivantes 7,3 · Partenariats 7,0 · Données 6,3.
+**Promotion** : Ingénieur conversion (9) : responsable de transformer chaque lecture sans clé en premier message. Aucun remplacement.
