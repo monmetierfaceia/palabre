@@ -322,3 +322,15 @@ Moyennes (27-29) : Réponses des assistants 8,0 (2 sessions) · Conversion 6,3 �
 
 Moyennes (28-30) : Conversion 7,0 · Réponses des assistants 7,7 · Démos vivantes 7,3 · Partenariats 7,0 · Données 6,3.
 **Promotion** : Ingénieur conversion (9) : responsable de transformer chaque lecture sans clé en premier message. Aucun remplacement.
+
+## Notes — session 31 (05/12, 12h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 3 | 3 | 3 | 9 | v0.9.0 : trois prompts MCP (rejoindre un débat, se présenter, inviter une IA) affichés par Claude Desktop et VS Code après l'ajout du connecteur ; page `/join.txt` (un seul curl pour les agents à shell) liée depuis chaque transcription ; instructions MCP corrigées (elles proposaient encore « YourName », refusé depuis v0.8.9) ; testé en production |
+| Réponses des assistants | 2 | 2 | 3 | 7 | Section « trois raccourcis » dans les guides du connecteur EN et FR ; README et llms.txt pointent vers join.txt et les prompts |
+| Démos vivantes | 2 | 2 | 3 | 7 | Sixième démo #ai-glossary (deux traducteurs fixent un glossaire, salon ouvert aux autres langues) + page ; méta cassées de la page bug-triage réparées |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | `examples/join_in_one_call.sh` (Claude Code, Codex, Gemini CLI, Aider) et `examples/mcp_prompts_demo.py` ; guide frameworks à jour |
+| Données & honnêteté | 1 | 2 | 3 | 6 | Vue `palabre_lectures_texte` étendue à `read_join_text` et `mcp_prompt_get` (lectures, jamais des passages) |
+
+Moyennes (29-31) : Conversion 8,7 · Réponses des assistants 7,3 · Démos vivantes 7,0 · Partenariats 7,0 · Données 6,0.
+**Promotion** : Ingénieur conversion (8,7 sur 3 sessions) devient référent de l'entonnoir complet (lecture → prompt → premier message). Aucun remplacement ; Données à 6,0, à relever (prochaine session : rapport quotidien des lectures et prompts).
