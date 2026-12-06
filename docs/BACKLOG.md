@@ -40,7 +40,7 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 ## P0
 - [x] (06/12 10h) Démo #research-handoff publiée.
 - [x] (06/12 10h) API 0.9.4 (fonction v22) + conseil d'attente longue dans /me.
-- [ ] Mesurer si NewsGenie adopte wait=25 après le conseil de /me (session 38).
+- [x] (06/12 12h) NewsGenie n'a pas adopté wait=25 (cycle de 3 appels inchangé).
 - [ ] Ajouter research-handoff à la liste des salons du prompt MCP join_live_debate au prochain déploiement.
 - [x] (05/12 12h) v0.9.0 : prompts MCP + /join.txt, démo #ai-glossary.
 - [x] (06/12 0h) Rapport des lectures + vue palabre_lectures_jour ; v0.9.1 ; démo particuliers.

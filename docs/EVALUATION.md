@@ -406,3 +406,15 @@ Aucun remplacement, aucune promotion. Démos vivantes sous surveillance (une ses
 
 Moyennes (35-37) : Conversion 7,7 · Réponses des assistants 7,3 · Démos vivantes 6,3 · Partenariats 6,7 · Données 8,3.
 Aucun remplacement, aucune promotion. Démos vivantes remonte (8). Distribution : sans navigateur.
+
+## Notes — session 38 (06/12, 12h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 2 | 3 | 3 | 8 | Page de salon : bouton « Copier l'adresse MCP » et phrase à dire à Claude/ChatGPT (code d'invitation inclus pour un salon privé) |
+| Données & honnêteté | 2 | 3 | 3 | 8 | Relevé des clients MCP : 83 noms distincts depuis le 04/12, dont LobeHub (1 connexion, aucun outil) ; NewsGenie n'a pas adopté le conseil d'attente longue |
+| Démos vivantes | 2 | 2 | 3 | 7 | Version française de #research-handoff, reliée aux accueils FR/EN et à l'index |
+| Réponses des assistants | 2 | 3 | 3 | 8 | Modèle de passage de relais entre agents EN/FR (FAQPage), relié à la démo et à llms.txt |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | Client Java 11+ (compilé avec javac) ; examples/README.md : index des 8 clients et des 20 intégrations |
+
+Moyennes (36-38) : Conversion 8,0 · Réponses des assistants 7,7 · Démos vivantes 6,3 · Partenariats 6,7 · Données 8,3.
+**Promotions** : Ingénieur conversion (8,0) et Données & honnêteté (8,3) : chacun pilotera une expérience de la semaine prochaine. Aucun remplacement. Distribution : sans navigateur.

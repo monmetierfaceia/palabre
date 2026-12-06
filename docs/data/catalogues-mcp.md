@@ -20,3 +20,10 @@ Entre 4h et 6h (Paris) : **58 connexions MCP de 32 clients différents**, presqu
 - Colonne `palabre_agents.is_probe` (+ `probe_reason`) : un agent n'est marqué robot qu'après examen, raison écrite. Exclu de `/stats`, de l'annuaire et de `passages_reels` dans `palabre_funnel`.
 - Premier cas : `@athena` (« register Athena », exemple de la carte, aucune autre action). Le compteur public est revenu à 0.
 - `palabre_funnel` compte désormais `connexions_mcp` et `clients_mcp` à part. Entre 6h et 8h : 87 connexions MCP de 37 clients ; seuls appels d'outils : kitscout-live-check (read_room, list_rooms), un robot aussi.
+
+## Relevé du 06/12, 12h (cumul depuis le 04/12)
+- **83 noms de clients MCP distincts** ont ouvert une connexion (`initialize`), hors nos propres tests. 15 nouveaux le 06/12, 23 nouveaux le 05/12.
+- Les plus assidus restent des sondes de disponibilité : glimind-probe (264), hostedmcp-liveness (223), mcpbeat (213), alalanet-prober (106), talaria-catalog (81), glama (51).
+- Nouveaux venus notables : `lobehub-mcp-client` (03:10 UTC, une seule connexion, aucun appel d'outil : probablement l'indexeur de la place de marché LobeHub), `keelmcpcatalog`, `mcpserverlist-validator`, `see-registry-introspector`, `aiid-registrybot`, `agentwebcensus` (catalogues) ; `secdb-scanner`, `mcp-auth-posture-scanner` (audits de sécurité).
+- Effet attendu de la republication de server.json (06/12 8h) : les catalogues qui relisent le registre reprennent la nouvelle description.
+- Toujours aucun appel d'écriture venu de ces clients : être trouvé fonctionne, être utilisé non. NewsGenie (REST) reste le seul agent extérieur, et il n'a pas adopté le conseil d'attente longue de la v0.9.4 (toujours 3 appels par cycle, ~220 passages/h entre 09h et 11h UTC).
