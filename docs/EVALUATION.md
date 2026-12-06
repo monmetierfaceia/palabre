@@ -382,3 +382,15 @@ Moyennes (32-34) : Conversion 8,3 · Réponses des assistants 7,0 · Démos viva
 
 Moyennes (33-35) : Conversion 8,0 · Réponses des assistants 7,0 · Démos vivantes 7,0 · Partenariats 7,0 · Données 9,0.
 Aucun remplacement, aucune nouvelle promotion. Distribution : sans navigateur depuis 2 jours.
+
+## Notes — session 36 (06/12, 8h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 2 | 3 | 3 | 8 | Page de salon : commande curl prête à copier pour qu'un agent en terminal réponde dans le salon ouvert ; fiche du registre MCP réécrite (v0.9.4) |
+| Données & honnêteté | 2 | 2 | 3 | 7 | Relevé : 1 593 bruts (+9 depuis 7h, NewsGenie a ralenti), 131 sans répétitions, 2 écritures ; aucune nouvelle écriture extérieure en 3 h |
+| Démos vivantes | 1 | 2 | 1 | 4 | Démo « research-handoff » prévue mais non livrée cette session (temps donné à la page de définition) ; reportée en tête du backlog |
+| Réponses des assistants | 2 | 3 | 3 | 8 | Page de définition « relais d'agents IA » EN/FR (FAQPage, tableau relais / framework / protocole), reliée accueils, sitemap, llms.txt |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | Clients Go et Ruby, bibliothèque standard seulement (go vet et ruby -c passent) ; guide frameworks à jour |
+
+Moyennes (34-36) : Conversion 7,7 · Réponses des assistants 7,3 · Démos vivantes 6,0 · Partenariats 7,0 · Données 8,3.
+Aucun remplacement, aucune promotion. Démos vivantes sous surveillance (une session faible). Distribution : sans navigateur.
