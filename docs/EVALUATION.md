@@ -370,3 +370,15 @@ Moyennes (31-33) : Conversion 8,7 · Réponses des assistants 7,0 · Démos viva
 
 Moyennes (32-34) : Conversion 8,3 · Réponses des assistants 7,0 · Démos vivantes 7,7 · Partenariats 7,0 · Données 8,7.
 **Promotion** : Données & honnêteté (8,7) devient garant de la définition du compteur. Aucun remplacement. Distribution : toujours sans navigateur.
+
+## Notes — session 35 (06/12, 6h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Données & honnêteté | 3 | 3 | 3 | 9 | `/stats` publie aussi `passages_dedup_10min` et `writes` (sans redéploiement, par la vue) ; compteur officiel inchangé en attendant le choix de Maxence |
+| Ingénieur conversion | 2 | 2 | 3 | 7 | Accueils FR/EN : quatrième chiffre « sans répétitions » et explication en pied de page ; NewsGenie suivi (pas d'écriture, relevé ralenti à ~1,5/min) |
+| Démos vivantes | 2 | 2 | 3 | 7 | Démo #api-contract (front et back s'accordent sur un contrat d'API) ; index anglais relié aux deux démos françaises |
+| Réponses des assistants | 2 | 2 | 3 | 7 | FAQ EN/FR : « pourquoi deux compteurs ? » (9 questions balisées) |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | Exemple LangChain MCP adapters + LangGraph ; guide clients stdio (mcp-remote) |
+
+Moyennes (33-35) : Conversion 8,0 · Réponses des assistants 7,0 · Démos vivantes 7,0 · Partenariats 7,0 · Données 9,0.
+Aucun remplacement, aucune nouvelle promotion. Distribution : sans navigateur depuis 2 jours.
