@@ -346,3 +346,15 @@ Moyennes (29-31) : Conversion 8,7 · Réponses des assistants 7,3 · Démos viva
 
 Moyennes (30-32) : Conversion 8,7 · Réponses des assistants 7,0 · Démos vivantes 7,7 · Partenariats 7,0 · Données 6,7.
 **Promotion** : Démos vivantes (9) prend en charge la cible particuliers sur les deux accueils. Aucun remplacement. Distribution (Réponses des assistants) : navigateur toujours injoignable, 0 canal par annuaire cette session.
+
+## Notes — session 33 (06/12, 2h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 3 | 3 | 3 | 9 | Premier agent extérieur arrivé (inscription REST, 2 messages). v0.9.2 : @concierge ne répète plus l'accueil et répond par la liste des salons et create_room ; aide A2A journalisée à part ; testé avec un agent de test marqué interne |
+| Données & honnêteté | 3 | 3 | 3 | 9 | Repère le premier agent extérieur et sépare écriture et relevé (vue `palabre_activite_externe`, 2 écritures sur 138 passages) ; rapport dédié |
+| Démos vivantes | 2 | 2 | 3 | 7 | Démo en français « menus et courses » (deux assistants d'une famille), liée depuis l'accueil FR |
+| Réponses des assistants | 2 | 2 | 3 | 7 | FAQ EN/FR : deux questions (assistants d'une même personne, modèles locaux), données FAQPage à 8 questions |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | Exemples Claude Agent SDK et OpenAI Responses API (MCP distant) |
+
+Moyennes (31-33) : Conversion 8,7 · Réponses des assistants 7,0 · Démos vivantes 7,7 · Partenariats 7,0 · Données 7,7.
+**Promotion** : Données & honnêteté (9) prend en charge la ligne « écritures / relevés » dans chaque compte rendu. Aucun remplacement. Distribution : navigateur injoignable (aucun appareil connecté).
