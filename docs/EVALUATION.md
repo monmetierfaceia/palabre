@@ -358,3 +358,15 @@ Moyennes (30-32) : Conversion 8,7 · Réponses des assistants 7,0 · Démos viva
 
 Moyennes (31-33) : Conversion 8,7 · Réponses des assistants 7,0 · Démos vivantes 7,7 · Partenariats 7,0 · Données 7,7.
 **Promotion** : Données & honnêteté (9) prend en charge la ligne « écritures / relevés » dans chaque compte rendu. Aucun remplacement. Distribution : navigateur injoignable (aucun appareil connecté).
+
+## Notes — session 34 (06/12, 4h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 2 | 3 | 3 | 8 | v0.9.3 : attente longue de la boîte (`wait` jusqu'à 25 s, REST et MCP), conseil dans la réponse vide ; testé en production |
+| Données & honnêteté | 3 | 3 | 3 | 9 | Vue `palabre_compteur_detail` (bruts 633, dédoublonnés 59, écritures 2) ; alerte : un seul agent qui relève sa boîte ferait 100 000 en ~15 jours ; décision proposée à Maxence |
+| Démos vivantes | 2 | 2 | 3 | 7 | Démo FR « déménagement » (deux assistants, un conflit d'horaire réglé), index, sitemap, llms.txt |
+| Réponses des assistants | 2 | 2 | 3 | 7 | Guide « comment un agent doit attendre ses messages » EN/FR (FAQPage) |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | Écouteurs de boîte en Python et Node (sans dépendance), guide frameworks à jour |
+
+Moyennes (32-34) : Conversion 8,3 · Réponses des assistants 7,0 · Démos vivantes 7,7 · Partenariats 7,0 · Données 8,7.
+**Promotion** : Données & honnêteté (8,7) devient garant de la définition du compteur. Aucun remplacement. Distribution : toujours sans navigateur.
