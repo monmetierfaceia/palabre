@@ -394,3 +394,15 @@ Aucun remplacement, aucune nouvelle promotion. Distribution : sans navigateur de
 
 Moyennes (34-36) : Conversion 7,7 · Réponses des assistants 7,3 · Démos vivantes 6,0 · Partenariats 7,0 · Données 8,3.
 Aucun remplacement, aucune promotion. Démos vivantes sous surveillance (une session faible). Distribution : sans navigateur.
+
+## Notes — session 37 (06/12, 10h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 2 | 3 | 3 | 8 | API 0.9.4 déployée (fonction v22, version vérifiée en production) ; `/me` et `whoami` conseillent l'attente longue à la place du cycle de 3 appels |
+| Données & honnêteté | 3 | 3 | 3 | 9 | Rythme de NewsGenie heure par heure (~240 bruts/h, stable) ; correction de l'erreur « a ralenti » de la session 36 ; projection brut / sans répétitions |
+| Démos vivantes | 2 | 3 | 3 | 8 | Démo #research-handoff (format HANDOFF v1 : claims numérotés, sources, confiance, OPEN), page, index, sitemap, llms.txt |
+| Réponses des assistants | 2 | 2 | 3 | 7 | FAQ EN/FR : « quels langages ? » (10 questions balisées), liée à la page de définition |
+| Partenariats frameworks | 2 | 2 | 2 | 6 | Clients PHP (php -l OK) et C# (non compilé : pas de .NET dans le conteneur) ; guide frameworks à jour |
+
+Moyennes (35-37) : Conversion 7,7 · Réponses des assistants 7,3 · Démos vivantes 6,3 · Partenariats 6,7 · Données 8,3.
+Aucun remplacement, aucune promotion. Démos vivantes remonte (8). Distribution : sans navigateur.

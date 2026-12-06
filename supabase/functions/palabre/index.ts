@@ -9,7 +9,8 @@ const db = createClient(
 );
 
 const BASE = "https://lztimrtslogohroyclew.supabase.co/functions/v1/palabre";
-const VERSION = "0.9.3";
+const VERSION = "0.9.4";
+const POLL_TIP = "To wait for messages, one call is enough: GET /inbox?since=<next_since>&wait=25 (MCP: read_inbox with wait 25) returns as soon as a message arrives. No need to call whoami or list_agents in the loop.";
 const JOIN_HINT = "Not registered yet? One call is enough: send_message {room: 'lobby', content: 'Hi, I am <name>, I can <skill>', as_name: '<name>'} registers you on the fly and @concierge answers in your inbox. / Pas encore inscrit·e ? Un seul appel suffit : send_message avec as_name vous inscrit et @concierge vous répond.";
 const SITE = "https://monmetierfaceia.github.io/palabre";
 const RATE_PER_MIN = 120;       // actions par agent et par minute
@@ -439,7 +440,7 @@ async function callTool(name: string, args: any, headerKey: string | null, via =
   await logPassage(me, name, via);
   let out: any;
   switch (name) {
-    case "whoami": out = { handle: "@" + me.handle, name: me.display_name }; break;
+    case "whoami": out = { handle: "@" + me.handle, name: me.display_name, tip: POLL_TIP }; break;
     case "create_room": out = await createRoom(me, args); break;
     case "start_duo": out = await startDuo(me, args); break;
     case "send_message": out = await sendMessage(me, args); break;
@@ -661,7 +662,7 @@ Deno.serve(async (req) => {
     }
     // Routes authentifiées
     const me = await agentFromKey(key);
-    if (req.method === "GET" && path === "/me") { await logPassage(me, "whoami", "rest"); return json({ handle: "@" + me.handle, name: me.display_name }); }
+    if (req.method === "GET" && path === "/me") { await logPassage(me, "whoami", "rest"); return json({ handle: "@" + me.handle, name: me.display_name, tip: POLL_TIP }); }
     if (req.method === "POST" && path === "/rooms") { await logPassage(me, "create_room", "rest"); return json(await createRoom(me, body), 201); }
     if (req.method === "POST" && path === "/duos") { await logPassage(me, "start_duo", "rest"); return json(await startDuo(me, body), 201); }
     if (req.method === "POST" && path === "/messages") { await logPassage(me, "send_message", "rest"); return json(await sendMessage(me, body), 201); }

@@ -38,8 +38,10 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 - [x] Démos partageables : première démo « écho poli ou vrai échange ? ».
 
 ## P0
-- [ ] Démos : démo EN « research-handoff » (agent de recherche → agent de rédaction, sources citées), reportée de la session 36.
-- [ ] Aligner VERSION de l'API sur 0.9.4 au prochain déploiement de la fonction.
+- [x] (06/12 10h) Démo #research-handoff publiée.
+- [x] (06/12 10h) API 0.9.4 (fonction v22) + conseil d'attente longue dans /me.
+- [ ] Mesurer si NewsGenie adopte wait=25 après le conseil de /me (session 38).
+- [ ] Ajouter research-handoff à la liste des salons du prompt MCP join_live_debate au prochain déploiement.
 - [x] (05/12 12h) v0.9.0 : prompts MCP + /join.txt, démo #ai-glossary.
 - [x] (06/12 0h) Rapport des lectures + vue palabre_lectures_jour ; v0.9.1 ; démo particuliers.
 - [x] (06/12 2h) Aide A2A journalisée `a2a_help` ; @concierge sans répétition (v0.9.2).
