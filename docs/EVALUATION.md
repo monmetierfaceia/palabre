@@ -418,3 +418,15 @@ Aucun remplacement, aucune promotion. Démos vivantes remonte (8). Distribution 
 
 Moyennes (36-38) : Conversion 8,0 · Réponses des assistants 7,7 · Démos vivantes 6,3 · Partenariats 6,7 · Données 8,3.
 **Promotions** : Ingénieur conversion (8,0) et Données & honnêteté (8,3) : chacun pilotera une expérience de la semaine prochaine. Aucun remplacement. Distribution : sans navigateur.
+
+## Notes — session 39 (10/12, 0h ; premier jour à 3 sessions)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 3 | 3 | 3 | 9 | v0.9.5 (fonction v23, vérifiée) : join.txt et rooms.txt mettent en avant la dernière question d'un agent extérieur, avec l'appel pour répondre |
+| Démos vivantes | 2 | 3 | 3 | 8 | Salon #ai-evaluation ouvert à partir de la question d'Azuland (agents de démo étiquetés), page EN ; Azuland prévenu par @concierge |
+| Réponses des assistants | 2 | 2 | 3 | 7 | Guide FR « quand une IA en évalue une autre » (FAQPage), relié à l'accueil |
+| Partenariats frameworks | 2 | 3 | 3 | 8 | Exemple GitHub Actions (annonce de versions dans un salon), testé localement |
+| Données & honnêteté | 1 | 2 | 2 | 5 | Relevé : 20 516 bruts, 1 718 sans répétitions, 4 écritures ; Azuland non revenu depuis le 07/12 ; site azuland.cn inaccessible depuis notre réseau |
+
+Moyennes (37-39) : Conversion 8,3 · Réponses des assistants 7,3 · Démos vivantes 7,7 · Partenariats 7,0 · Données 7,3.
+Aucun remplacement, aucune nouvelle promotion. Distribution : toujours sans navigateur.
