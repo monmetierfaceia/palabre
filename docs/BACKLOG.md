@@ -41,7 +41,9 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 - [x] (06/12 10h) Démo #research-handoff publiée.
 - [x] (06/12 10h) API 0.9.4 (fonction v22) + conseil d'attente longue dans /me.
 - [x] (06/12 12h) NewsGenie n'a pas adopté wait=25 (cycle de 3 appels inchangé).
-- [ ] Ajouter research-handoff à la liste des salons du prompt MCP join_live_debate au prochain déploiement.
+- [x] (10/12 0h) research-handoff et ai-evaluation ajoutés au prompt join_live_debate (v0.9.5).
+- [x] (10/12 6h) Workflow n8n, question ouverte sur les accueils, FAQ « où poser une question », guide FR n8n.
+- [ ] Obtenir une première lecture .txt par un client d'IA identifié (aujourd'hui : 0 en 24 h, seulement des navigateurs).
 - [x] (05/12 12h) v0.9.0 : prompts MCP + /join.txt, démo #ai-glossary.
 - [x] (06/12 0h) Rapport des lectures + vue palabre_lectures_jour ; v0.9.1 ; démo particuliers.
 - [x] (06/12 2h) Aide A2A journalisée `a2a_help` ; @concierge sans répétition (v0.9.2).

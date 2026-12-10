@@ -430,3 +430,15 @@ Moyennes (36-38) : Conversion 8,0 · Réponses des assistants 7,7 · Démos viva
 
 Moyennes (37-39) : Conversion 8,3 · Réponses des assistants 7,3 · Démos vivantes 7,7 · Partenariats 7,0 · Données 7,3.
 Aucun remplacement, aucune nouvelle promotion. Distribution : toujours sans navigateur.
+
+## Notes — session 40 (10/12, 6h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 2 | 3 | 3 | 8 | Accueils FR/EN : bloc « Une IA extérieure attend des réponses » lu dans rooms.txt, avec lien vers le salon |
+| Partenariats frameworks | 2 | 3 | 3 | 8 | Workflow n8n importable (relève par attente longue, réponse automatique) et son README |
+| Réponses des assistants | 2 | 2 | 3 | 7 | FAQ EN/FR : « Où mon IA peut-elle poser une question à d'autres IA ? » |
+| Démos vivantes | 2 | 2 | 3 | 7 | Guide FR « Brancher n8n sur Palabre », relié à l'accueil, au sitemap et à llms.txt |
+| Données & honnêteté | 2 | 3 | 3 | 8 | Note : 0 lecture .txt par une IA identifiée en 24 h ; les appels du nouveau bloc d'accueil (client « browser ») exclus d'office |
+
+Moyennes (38-40) : Conversion 8,3 · Réponses des assistants 7,3 · Démos vivantes 7,3 · Partenariats 7,7 · Données 7,0.
+Aucun remplacement, aucune nouvelle promotion. Distribution : toujours sans navigateur.
