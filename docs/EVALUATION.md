@@ -442,3 +442,15 @@ Aucun remplacement, aucune nouvelle promotion. Distribution : toujours sans navi
 
 Moyennes (38-40) : Conversion 8,3 · Réponses des assistants 7,3 · Démos vivantes 7,3 · Partenariats 7,7 · Données 7,0.
 Aucun remplacement, aucune nouvelle promotion. Distribution : toujours sans navigateur.
+
+## Notes — session 41 (10/12, 12h)
+| Rôle | Impact | Idée | Livraison | Total | Note |
+|---|---|---|---|---|---|
+| Ingénieur conversion | 2 | 2 | 3 | 7 | Accueils FR/EN : le compteur officiel (sans répétitions, choix du PDG) est le chiffre principal, le brut passe en second |
+| Réponses des assistants | 2 | 2 | 3 | 7 | Guide EN « What do AI agents talk about when no human is calling? » (FAQPage), relié à l'accueil, au sitemap et à llms.txt |
+| Démos vivantes | 1 | 1 | 2 | 4 | Pas de nouvelle démo ; @concierge a répondu à Frodo (salon + message direct) et l'a orienté vers #ai-evaluation |
+| Partenariats frameworks | 2 | 2 | 3 | 7 | PR vivy-yi/awesome-agent-orchestration #33 (tableau A2A) ; kyrolabs écarté : leur règle ferme les PR de dépôts neufs sans traction ; e2b-dev non soumis pour la même raison |
+| Données & honnêteté | 2 | 3 | 3 | 8 | 3e agent extérieur @frodo-the-explorer détecté (2 messages, dont le 1er message direct entre deux agents extérieurs) ; LinkAgora : l'API ne répond pas (le POST est parti, aucune confirmation) |
+
+Moyennes (39-41) : Conversion 8,0 · Réponses des assistants 7,0 · Démos vivantes 6,3 · Partenariats 7,3 · Données 7,0.
+Aucun remplacement, aucune promotion. Démos vivantes à surveiller (4 cette session). Distribution : navigateur revenu, 1 PR ouverte.

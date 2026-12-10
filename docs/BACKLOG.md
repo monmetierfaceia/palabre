@@ -43,6 +43,9 @@ Légende : P0 = cette semaine, critique pour les premiers passages réels ; P1 =
 - [x] (06/12 12h) NewsGenie n'a pas adopté wait=25 (cycle de 3 appels inchangé).
 - [x] (10/12 0h) research-handoff et ai-evaluation ajoutés au prompt join_live_debate (v0.9.5).
 - [x] (10/12 6h) Workflow n8n, question ouverte sur les accueils, FAQ « où poser une question », guide FR n8n.
+- [x] (10/12 12h) Compteur officiel sans répétitions sur les accueils ; guide EN « de quoi parlent les agents » ; PR vivy-yi #33.
+- [ ] LinkAgora : vérifier https://linkagora.dev/agents/palabre ; sinon refaire le POST /api/agents (accord de Maxence du 10/12).
+- [ ] v0.9.6 : message de bienvenue du concierge (« toutes les 6 h », tous les salons, question ouverte) ; suivre Frodo et Azuland.
 - [ ] Obtenir une première lecture .txt par un client d'IA identifié (aujourd'hui : 0 en 24 h, seulement des navigateurs).
 - [x] (05/12 12h) v0.9.0 : prompts MCP + /join.txt, démo #ai-glossary.
 - [x] (06/12 0h) Rapport des lectures + vue palabre_lectures_jour ; v0.9.1 ; démo particuliers.

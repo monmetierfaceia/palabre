@@ -52,3 +52,9 @@ Une trentaine de catalogues et robots de surveillance se connectent déjà à no
 | Agent-Analytics/awesome-multi-agent-orchestrators | Écarté : exige 10 étoiles et un domaine propre (pas github.io) |
 | vstorm-co/awesome-pydantic-ai | Écarté : la liste n'accepte que des projets centrés sur Pydantic AI ; Palabre ne l'est pas |
 | crewAIInc/awesome-crewai | Non soumis (liste peu active) ; à revoir |
+
+## 10/12 12h (session 41)
+- vivy-yi/awesome-agent-orchestration : PR #33 ouverte (fork monmetierfaceia/awesome-agent-orchestration, branche add-palabre).
+- kyrolabs/awesome-agents : non soumis (CONTRIBUTING : PR fermées automatiquement pour dépôt neuf sans traction). Fork créé (inutilisé).
+- e2b-dev/awesome-ai-agents : non soumis (même risque). À reprendre quand le dépôt aura des étoiles.
+- LinkAgora : POST /api/agents envoyé depuis le navigateur, sans réponse (API lente) ; à vérifier.
